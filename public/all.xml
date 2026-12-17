@@ -1,13 +1,661 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1797515287396"?>
+<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1797533036790"?>
 <rss version="2.0">
   <channel>
     <title>Roster Watch - all player news</title>
     <link>https://benedwards410.github.io/roster-watch/public</link>
     <description>Every item matching a rostered player, deduped across sources.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:48:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:43:56 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://benedwards410.github.io/roster-watch/public/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trevor Lawrence remains out of Jaguars practice on Thursday [Trevor Lawrence]</title>
+      <link>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-remains-out-of-jaguars-practice-on-thursday</link>
+      <guid isPermaLink="false">a12b8c7ad498783b</guid>
+      <pubDate>Thu, 17 Dec 2026 18:15:34 GMT</pubDate>
+      <source>ProFootballTalk</source>
+      <description>Jaguars quarterback Trevor Lawrence did not practice on Wednesday and he&apos;s headed for the same listing on Thursday&apos;s injury report.</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders: Todd Monken prepared us for when headsets went out [Shedeur Sanders]</title>
+      <link>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-todd-monken-prepared-us-for-when-headsets-went-out</link>
+      <guid isPermaLink="false">15e356ac9395c2c0</guid>
+      <pubDate>Thu, 17 Dec 2026 16:22:33 GMT</pubDate>
+      <source>ProFootballTalk</source>
+      <description>When the league-wide headset outage struck on Sunday, the Browns&apos; offense was on the field.</description>
+    </item>
+    <item>
+      <title>Why there&amp;#039;s growing belief that Shedeur Sanders can &amp;#039;absolutely&amp;#039; be the Browns&amp;#039; answer at QB [Shedeur Sanders]</title>
+      <link>https://www.cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl/</link>
+      <guid isPermaLink="false">f2bf69a7f735c547</guid>
+      <pubDate>Thu, 17 Dec 2026 16:22:43 GMT</pubDate>
+      <source>CBS Sports NFL</source>
+      <description>After a string of impressive performances, Sanders is changing perceptions around the league and potentially altering Cleveland&amp;#039;s plans at quarterback</description>
+    </item>
+    <item>
+      <title>Chargers vs. 49ers prediction: Can Justin Herbert, offense build off best performance of the season? [Justin Herbert]</title>
+      <link>https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/</link>
+      <guid isPermaLink="false">75342f64c130923c</guid>
+      <pubDate>Thu, 17 Dec 2026 14:46:35 GMT</pubDate>
+      <source>CBS Sports NFL</source>
+      <description>Justin Herbert looks to stay hot against the best team in the NFC.</description>
+    </item>
+    <item>
+      <title>How Chargers interim OC Shane Day got Justin Herbert back on track in 3-TD outing vs. Raiders - NFL.com [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2h4eEx4WHBRWnN3bjFRMW10eTdzWFk0WFROb3NZaFhUWWktVlpMQXQwQzZrZGFOT21hZkRlMXpVTS1oOXloa2h2d05ub0NnWUZyYmU4QV8zZC1RZHpmM1NyMlNrOTAzdjdZS2ktNlhRN0EyR1QyRUZLTEd4cGVZX2s5SG9NUnpCNnYxU0dlSWtNWkgzUHhDWWxFOWMxVExvY1huZkRZVTZ6MFZ6UU1JdzI1anhXOE00?oc=5</link>
+      <guid isPermaLink="false">ee346e40060c923a</guid>
+      <pubDate>Thu, 17 Dec 2026 16:08:13 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>How Chargers interim OC Shane Day got Justin Herbert back on track in 3-TD outing vs. Raiders &amp;nbsp;&amp;nbsp; NFL.com</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence Absent from Thursday&apos;s practice - Fantasy Footballers Podcast [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxPbXRnUEVTWks3VlVlNWhpbWlIU2Mzd3FJbFdrQ1pjQ2RDU1djWndoUU1Cczc1ZktabjR4SEJDOXRqTXBUVkd1Qy1Sazl4clB4ZTB2SFN0MXpmaURFRTRZYmdLQUtJTU1GTHdvMlFmMEdTd2VqZ3R2OVBRLTdPTjhDTjlJTVhkQl9jVjlDWDAxN2staElJbWRCc25uUEhXQQ?oc=5</link>
+      <guid isPermaLink="false">1e0e39ace6b89fd5</guid>
+      <pubDate>Thu, 17 Dec 2026 17:36:46 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Trevor Lawrence Absent from Thursday&apos;s practice &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders reflects on Browns growth: ‘I’m not where I want to be’ - FOX 8 News [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFJxX1Y2ZFo4bmtJSHl5Z3dPX0wtLVM2c2I2U1ZGcGUzdVpncVY1R29JLThyRm9uZTdlMHVVYmtpa21CY2FDb2xibjc2LUJRNHc3QjRJVkRuczhFQTc0OFhETGVvYnM0SXRxRlE0V3ZBYUFXOS1lMkI4NU5NSkpKdkJXVVZMZWtMb0UwdGd0N1UwX3Zv?oc=5</link>
+      <guid isPermaLink="false">d1eeff0208491726</guid>
+      <pubDate>Thu, 17 Dec 2026 15:29:18 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders reflects on Browns growth: ‘I’m not where I want to be’ &amp;nbsp;&amp;nbsp; FOX 8 News</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence in concussion protocol: What steps he must pass to play - The Florida Times-Union [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM19yVTFGelVxVlZLNmxweU5kOWpjZFZaUUZLVEp1dkJTVjdxTjRSbU9yVnVfdVhldVZxQzI3WFU2c2dUbE1tSU5zTm5ySkFZcjlQYlo0aktPM0xqeXRGR2o3UjhjM0x1YUF4ZXBEX2NLeDFNa040WXppcW1vSThIR2pTZ29oaEtUWWRIY0F1Z0hoSmlOcnNLSGZKQ0JsdkJmNDNkM3lqa1JCSW9HRGpMR25oeTdSVEVUa2dJdUoybGpnTG5CRmRLOTJxeXRHM3Q5S1V5WVEydE9RQWp0emFrVHZzWGxqVXN0ZXlfR2RCa2RnMFNfbFJZeHUtanZQT05tbUF3eU5KeXU?oc=5</link>
+      <guid isPermaLink="false">f3f74595ac9d7c5c</guid>
+      <pubDate>Thu, 17 Dec 2026 17:26:58 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Trevor Lawrence in concussion protocol: What steps he must pass to play &amp;nbsp;&amp;nbsp; The Florida Times-Union</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders and Todd Monken turned a headset outage into a Browns breakthrough - Dawg Pound Daily [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1Q4RXpSZVpnMGlteGpSVng0ai03VEIybmNhcGl2NzRzWWM3NFRybG03c0RUNnFQeUphNzNVWi14WFhTeDBqVXdZaHM0YTlpcW9STnhKUFN3cE5pSGVSd2lMMzlIclZ4ejR6WlplWVlTTF9xeXVPRzI4UTFkUGlJQ1BDS3hhc2dWNFVYaDZhOWtMS3lnWml1d0Y4Y3V1ay1hUmNtTHl2UEE2dzNMTS10aUQtUk1vaUdqbXVLVGctTQ?oc=5</link>
+      <guid isPermaLink="false">92a9c44b9813c6cf</guid>
+      <pubDate>Thu, 17 Dec 2026 17:06:37 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders and Todd Monken turned a headset outage into a Browns breakthrough &amp;nbsp;&amp;nbsp; Dawg Pound Daily</description>
+    </item>
+    <item>
+      <title>Why there&apos;s growing belief that Shedeur Sanders can &apos;absolutely&apos; be the Browns&apos; answer at QB - CBS Sports [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRaWm5yeU0xZFRKRW9zQ3RxREszS1l1VWdFZzBGbDJzcWpydUZVOHM1WThsSXlRV2w2OU9ITVVkTnVUWDMzb0xfOFpmSm5sV2RtN0tIUER4b0Vmei0zVDZZWkxscUJ1bHdwSGVhTjNXZzdhWExwcHhkcFVfdUtiOXdfYVJ6d0RSN3dIamZJY1Q5dw?oc=5</link>
+      <guid isPermaLink="false">9bca2a89bd3e5f9f</guid>
+      <pubDate>Thu, 17 Dec 2026 16:09:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Why there&apos;s growing belief that Shedeur Sanders can &apos;absolutely&apos; be the Browns&apos; answer at QB &amp;nbsp;&amp;nbsp; CBS Sports</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders is catching the Giants&apos; defense at a really bad time - GMEN HQ [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1g4dDJtOEU5d2FXdFVsMS15TG5GVndDVVhRM1VjQjVHUXZIRlpHbHY4VDVyeUNva3JZMVgwdHJHZWUtV25jUW9yZDI2TkF3Q3o4NTd4QUJuTVNrMUdqbFpFUG44WlBrdGNUSkR1Q1lfQUMwUi0yTDFDcGJIUXlmLWZobkR1LUVfYlYxSUlPWmZiV2s?oc=5</link>
+      <guid isPermaLink="false">1afa823708c421b9</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:04 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders is catching the Giants&apos; defense at a really bad time &amp;nbsp;&amp;nbsp; GMEN HQ</description>
+    </item>
+    <item>
+      <title>Justin Herbert’s sudden turnaround has been attributed to 1 specific reason - Yahoo Sports [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxQOENkRmlmWV9vV2xrVVRDeTdmTC15dEFveEdmQnQzRGIzWExmV2gzSHRIRWF4ajhZZnpUMGxVWXVKMjV4OF9MeFBJN3JHc3h2ZzJaVlUtdFp2RWozeUN3Rm9SeUcycHl3UEdPbnYtWUdBM241LTZZb2VxLWRNazFiblU5Ry1wdkJBVlE2U3lrTGFXWXZjNUlqUGhldDA?oc=5</link>
+      <guid isPermaLink="false">acd88248ff222e4d</guid>
+      <pubDate>Thu, 17 Dec 2026 17:01:42 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Justin Herbert’s sudden turnaround has been attributed to 1 specific reason &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Nathan Zegura: Shedeur Sanders Is Playing Like a Franchise QB - Audacy [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUxIWjJScWx4dTBFdjkza1phQ3NmcWFRVmFVQzhoelg2S3F1M2hVbHFxZ1FnS2VfbFgtZGdUdGpnYjF2V0VsQng1VjhfNHdwSVNWbmpIYUNBR05PXzJPdi1iV3dHbTVkWDdyT295cTFwclRuRUJjUjB1bWNBaGY2SFB5amFPS0dfdW8tblBDU28xd2tFalV4NHRDMXBlN05jNnhWN2lUWU5YRGNaSHVoTklXM1JuSEFI?oc=5</link>
+      <guid isPermaLink="false">032d32c7dfcd3cb1</guid>
+      <pubDate>Thu, 17 Dec 2026 14:38:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Nathan Zegura: Shedeur Sanders Is Playing Like a Franchise QB &amp;nbsp;&amp;nbsp; Audacy</description>
+    </item>
+    <item>
+      <title>Can fantasy managers trust Justin Herbert tonight against the 49ers? - Touchdown Wire [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZm9tOXRXM3VfdUxTRlJwUXVSV0tlMWJHUUFBbjRnY2hiTHBKUlpUZlRZNmkteFc2Z0RuV0FKa2JUdkVqYzdrSG1obWpnaWdET3JzeF94Z1ptOVNvYlgtcUNRTldocllJZDE5Rk1UaWd1UklmQkxYWWg1SnMyNUxmRmMxQUJGNGc2dVFwQ2dQVmVQaWNrenNtcGVBWnlPWFBaOHROV19HbHdmQXgwRUxGeHlxWlE0M0lnZmpDTU1PTkd0eHk5M2ZSZnB5OWlQMzJGRmhoc3J4YVlMRFowakx2Z0JoejBDejk3?oc=5</link>
+      <guid isPermaLink="false">64d18dfee019822f</guid>
+      <pubDate>Thu, 17 Dec 2026 14:38:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Can fantasy managers trust Justin Herbert tonight against the 49ers? &amp;nbsp;&amp;nbsp; Touchdown Wire</description>
+    </item>
+    <item>
+      <title>Is the national media finally buying into Shedeur Sanders as the Browns&apos; franchise QB? - WKYC [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMitwJBVV95cUxONXptYVhwZm5sTWZHd1pkUUo0S2pfQXAzLWtUUDZNd3JKcG0xQXdkQldLTU9NNDVqS21qUDZrLXczUDdxc1dqQnRBZllkVTB5eDVZdWxRd2FqYXdyUjR1OGZINUlhZTZtdmV2bjRFWVNqSmtBZmxZT3lvOFMtYzhIOVZSTU5saVdoSl9MMWpMcjBVV0d4dkxybzhmSFAtdTlPTVZiTndBY2g1NFktYjJ2N0xUeG01dGVqWURZelB3N3ZkSGhrUmNubEJVU2JZVU5pcVBKbkdGUVVtc0VUNFd1emZzMk13Vlc3ZVFYNDdHdWRwb0gtWTR3TDI3QXl2RTZBZ1RqRXh0Mmk4dXdYSDlWMUdNaV82MkprRV90akRWME04N3B6LWpPWEtrUmo4dVhvblk1U2hadw?oc=5</link>
+      <guid isPermaLink="false">a80160de2f6277e4</guid>
+      <pubDate>Thu, 17 Dec 2026 16:52:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Is the national media finally buying into Shedeur Sanders as the Browns&apos; franchise QB? &amp;nbsp;&amp;nbsp; WKYC</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence (concussion) not seen practicing Thursday - FantasyPros [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNUTVGZWo1MzBheUlRUWdpaVNVNERranB4bE9FQm14S2tpMU9KeUNxYmx2SjhuY1A1RkpMSExOSnV5WkV3ckxBR0FLd1l6enduQWJiSElvdEZNMGFWNURXVVJNdFFBLW1KcjlMZUJKOG94RGdTUE5VQjE1bTBXdVB3Tjg4RjB6R2V1YkZrd1BTM0g4VlN5MHVUSTF2MHhhS0xIc0RNQk9R0gGrAUFVX3lxTE91bWd5VFVUSGNoWm9FYXkzbW5DWk80WEZOX2lYX0JNY0FHNmduRlpwSGVwRlRGMWowZF8zQ0tlR2xBME04NG92M2pFOFJ0aFN4Q1hMNDdtbkdYcHRST29RT1BRQVBTTURmSUdPZks3M3l6cFBNaGN3aG9Hb191TUgxOTB3WVNRYUZBSVpZZVBVY1liYjZFZ0g0VUZOaG90VTFGRVgzYnU1dlFlZw?oc=5</link>
+      <guid isPermaLink="false">c91c91e733bbd45f</guid>
+      <pubDate>Thu, 17 Dec 2026 17:33:16 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Trevor Lawrence (concussion) not seen practicing Thursday &amp;nbsp;&amp;nbsp; FantasyPros</description>
+    </item>
+    <item>
+      <title>Predicting James Cook&apos;s Week 15 stats vs. Bears - BuffaLowDown [James Cook]</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEcyeWxtRGU5dXZBRWQ1RDRoVkZobkwxTC12Zkw3WHBrVVpzRzhOaUI2RWIwSTJHR0dkcDdwZFVhVmN6ZF9zWmR0NEdfTnVqUVJSaUptLWJPcTQ4dFJvcGdyOE1aVlJ5bG54WHVqVENOVElIOEpoZ2MzUk1aUXhnTV9vNWlELXZfQ2x6NFRwam03aldxVUpXWEh5V2NCNTBIZWR1cE5KUQ?oc=5</link>
+      <guid isPermaLink="false">a21f11449d795f6f</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:01 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Predicting James Cook&apos;s Week 15 stats vs. Bears &amp;nbsp;&amp;nbsp; BuffaLowDown</description>
+    </item>
+    <item>
+      <title>Ranking the 3 Best Jaguars Regular-Season Finishes of All Time: Trevor Lawrence&apos;s Common Denominator - Sports Illustrated [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVF5Sk1LQ3dEZUdldzJNNGtfTDA4MDJCNFRIMlpDT25NTkl1TXJDa19ZWHAzQnBSZUpDSWNzQmtKZjRLZk5CWXdlRGdRNDdwUnFLWmMwdE8zQ1R1UVZFNTJSWHlsMEZTeWVmc1pFRm1FZWdMc1F2eTQ2OHRuWU41a2RLTV9kTzBIVDJ3c0dWeEJEbzM1NGdNSm5HRl9KeUxPZFlNY0FLZUtiVTcyclRjOHNVME9sQy1VMVAteHFITmgzYk1MaHl0QWl4cTlmbWFoamlySmJiNA?oc=5</link>
+      <guid isPermaLink="false">560ff03837ab12bc</guid>
+      <pubDate>Thu, 17 Dec 2026 18:24:11 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Ranking the 3 Best Jaguars Regular-Season Finishes of All Time: Trevor Lawrence&apos;s Common Denominator &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>What has been the driving force behind Shedeur Sanders&apos; growth and maturity in Cleveland? - WKYC [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWXpWMm4yM1FSMjl1V2ZZQUJxQkJ2akhQSFpoNldLSWFLTXJaUkZsbENITFZUMnpTeldRZU1CLUhoSmlnb3RNMG1yS2p1aE5PVkRQT2lXVHAyanNPRkx4ZWE5TXVuWmtmYmN1Y3kzY1RVeUlYbFlXVjQ3c0R5dVBadzRDbk5Nc2NoZlJuYmNHQ1JmOERnV1ppMlV6d3VGYXl0MG5GVTdneFlnaDVGSVdQSVJKOEp2a0QtM21GajlvclY1MzI0QVQ5dTZLRkl4U1JuTGFYanF6d3U0QnA0WVVwMjdDTXExWTN2WGhselFpOHNlS2lxRElKQkIxQml1WTl4V1QxQU5HWEp3cmQ2RWFYTmlPc1lIS0YtQlc3Sm1JdXlhMWV5c3JfOWVsLU5MVURkaExaYkRiT25UR28?oc=5</link>
+      <guid isPermaLink="false">2be5d28ed0a41bf5</guid>
+      <pubDate>Thu, 17 Dec 2026 15:19:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>What has been the driving force behind Shedeur Sanders&apos; growth and maturity in Cleveland? &amp;nbsp;&amp;nbsp; WKYC</description>
+    </item>
+    <item>
+      <title>No Fence Riders PT2: Will Browns QB Shedeur Sanders avoid his first INT of the season vs the Giants? - WKYC [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiygJBVV95cUxOZ1hfTERUZzNPOG9XQkJ4WDFKNTI3R1cyUVR2ejRxb0sxb1RQYU1YSk5hMUVQSEVUVG9CWi03aHNyR1lnOTBDd2E3c0EwQTdTQ1BPeVNIa3M3RXRqT21ZZThpNlNBcWJkZFRhRkFha0hFeWVXRUlBM1UyWF9hVkh2MXFMR3BDMkI1VGQxYl9YRC14R00zRUZXM3d1bDZBdFVyeENZLTNiUk1GRHlGMmFjeTUtMVFHN2RmOFd0MzFKWXVqNGlZM1Z3QXhVSEFkNUVkV3l4Q1hzeVVWdFpOLWlnTTlkeG5xUTRMdG9mVWtsSXNVMk9wY2hDNFF1Zl8zNFNEOExfMXo3WGE2WDVtUnBQaW8xdTNITDh1Z2M2ZTFYNUpkV0dYVFA1dEhWNjY1a0MzdlJVS29lSkREeXV0SnVLYjZhS25yQ3NaUWc?oc=5</link>
+      <guid isPermaLink="false">0678922966a5c588</guid>
+      <pubDate>Thu, 17 Dec 2026 16:38:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>No Fence Riders PT2: Will Browns QB Shedeur Sanders avoid his first INT of the season vs the Giants? &amp;nbsp;&amp;nbsp; WKYC</description>
+    </item>
+    <item>
+      <title>“What White America Says He Couldn’t Do”: Terrell Owens Backs Shedeur Sanders for Greatness Despite Being Snubbed by Browns for Deshaun Watson - NewsBreak: Local News &amp; Alerts [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMisgJBVV95cUxQUGZqRUFpMVVSdlFPRzZKZm1WNXRZbjRjV0lfZDdka0VaSEMycHpJUWhENWtfbXN2dGtlWlk2a3ExVzhwbDVpZDFGR0Q3NlU0emhkM3AtenRkYUNhaVU2b3pCQkRFRDR2VURNcWV2VXhXZW1fV1Z0eDVBUlhkbXdZRXRuSkJnSG9QdmNWbTZOREJNUUFkMUNoVWdncGE3dE4yYXkzOVZncXNjckdmSHV2YXFybi1CdU9TTWxzdWMxVzFCeEszSmdEWmRFRWl5MGhYVzVCMy1GY2hvT3lxZzB1OThKcjN4X3NsU2Z2VXQ3Z0ZwQlRMOEZ5aWl5MFlpMlVxdWhoYU8teEtMZEdNZnBraUh0ZUxRVUx0eUptOTRZMGQxbXZkaEVZaFpNdmc3R1FJQUE?oc=5</link>
+      <guid isPermaLink="false">6e830bac00fd8092</guid>
+      <pubDate>Thu, 17 Dec 2026 15:32:44 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>“What White America Says He Couldn’t Do”: Terrell Owens Backs Shedeur Sanders for Greatness Despite Being Snubbed by Browns for Deshaun Watson &amp;nbsp;&amp;nbsp; NewsBreak: Local News &amp; Alerts</description>
+    </item>
+    <item>
+      <title>No Fence Riders: Will Shedeur Sanders complete 65% of his passes against the New York Giants Defense - WKYC [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiygJBVV95cUxNemFxWkhoMlpPenc3aEFZRFliYzMySjhDcjI2Q21zTWFadGFpQ3czaVhvNFBWTnl1VHBZRjlZV1lUOHJTaWFLQ2FaSFdBXzhGNkkzVzFBeGgzRmcwYVdYSFV3OHp2Q3d6QkZaYlpUeDlERkhsS3VKN2daRWZEVVNNQmZxMGc4M185RTRLUm5PbVN3eTQ3MnViYWFkbWs5cWdhLVNzVWtqTWpIMmVUSWVHRGJyc0FxSG50Z0RCU1pxXzV1YWM3X1lEU0FlVTlwc1ZMWjlreXpJcURlYUhaaWtQMTVBTzJGdmhYRlZjVzJHQjlzUi1TVk9ya1BlTHR4SnpKbXFsZ2c5ZWRfZF9DSUROeG54S2tSclRCX2J3RGJFREdCbVZKeG15ZUNqSUF4eHlLX21oTEJnUl8yOW1jS3dhVHV4YW1uN3piMGc?oc=5</link>
+      <guid isPermaLink="false">06f56039c1f401df</guid>
+      <pubDate>Thu, 17 Dec 2026 15:49:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>No Fence Riders: Will Shedeur Sanders complete 65% of his passes against the New York Giants Defense &amp;nbsp;&amp;nbsp; WKYC</description>
+    </item>
+    <item>
+      <title>Insider Issues 1-Word Update on Shedeur Sanders’ Browns Future - Heavy.com [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNZm1xVi1fRHJXTkJsWGxZMXgxa0c5aUlyYkxLR0FQRWpPWGlwbE8yUHhCT3pYd2t4eFNSSzFzLUpCT1phWm1GVzd0Z3FQUTRhUjlGa0xOLUhzSmJtTHFKVkJ4OWdWN0RFbXAyNHFoc0hUM08zbWtzaGRxNHppajJmNzlyV3FsS3hiSzREbA?oc=5</link>
+      <guid isPermaLink="false">0c63091ef36ccc6b</guid>
+      <pubDate>Thu, 17 Dec 2026 16:40:55 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Insider Issues 1-Word Update on Shedeur Sanders’ Browns Future &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>Daryl Ruiter on Browns&apos; keys to playoff push, Shedeur Sanders finding consistency, run game success - Audacy [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdi1PZFZBOFl4M3pSZ2ZwVXA5UkFScVRTeG5HZWEzWWZjRlFRbVNVRDNDWHNsZ2c0cXQ1bUI2b2xPdzZ2VWdCc3JzQWNrd1phc0RrY2RfWXpqLTI5RXdYUHdicFh5bG5oaXBYaklkWUVCSTZhMFBNaTJMOUxtdjV5dGFua2tiR3ZLZ3NaUlVrRW04NEd5UHk2ZVNsOEd5NS1WcVdtTWpENDg1S2RnZ0ZleWtNZS1KWU1KaTIxcFdLUFkzMTByZFktUlhoeHVlMDAyNi1mMF9fbWZzX2c?oc=5</link>
+      <guid isPermaLink="false">a0a04a6a5333ca2c</guid>
+      <pubDate>Thu, 17 Dec 2026 18:20:57 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Daryl Ruiter on Browns&apos; keys to playoff push, Shedeur Sanders finding consistency, run game success &amp;nbsp;&amp;nbsp; Audacy</description>
+    </item>
+    <item>
+      <title>Colin Cowherd Compares Shedeur Sanders To NFL MVP Frontrunner Brock Purdy - The Spun [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxQbU1GR1ZxV1VQMVNuVHgxQXdrdFBEODlnSkZtS0l4WUY0Tkw1YVF5TS1qX2JtVFZ0WkU5Rmw2dXJ1cjhZNmpMVzlfMENaZVVPNEVsbkNtVWc2YktfMkJkQ1VRLWtTTmhhamNTSDlCUW9QbjVkZzFsMG93Y1J4TGNpVzFSeExNSS1obVREVU1hVTR1OENDZnN3M2RmYjY2dw?oc=5</link>
+      <guid isPermaLink="false">2afd2dce207d1b56</guid>
+      <pubDate>Thu, 17 Dec 2026 16:16:11 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Colin Cowherd Compares Shedeur Sanders To NFL MVP Frontrunner Brock Purdy &amp;nbsp;&amp;nbsp; The Spun</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders Emerging as Browns’ Answer at Quarterback - BVM Sports [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnlHRlRUQ3k0MFBfU2ZSNkRYUmVSSWhndnhLMDItVnBjTFRGTG9nLXZtcXQ4MjAxaHJBY0hocmczR3J5Y24wbzJ3RUVxODBwR3dOY1BaZzMtYnRVYVVfZlUyd3JEUldVQV9Ic0NudVQ2S3YzNF9uaHdXZTZ6TVQyeHNqRUszV202VXh5RkhhWlJfMWV3?oc=5</link>
+      <guid isPermaLink="false">5c6ace9603265d7b</guid>
+      <pubDate>Thu, 17 Dec 2026 17:34:18 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders Emerging as Browns’ Answer at Quarterback &amp;nbsp;&amp;nbsp; BVM Sports</description>
+    </item>
+    <item>
+      <title>Justin Herbert&apos;s Struggles Were a Direct Reflection of Mike McDaniel, Ex-Eagles Scout John Middlekauff Says - Pro Football Network [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQVW9QWVpNaHBxc3U0VGk1RDNCUGxjTUFDRTdxb1l4RGN3bG1aVXZ0bTRpb3pibG5WTE9FRWtOYmliWThFMi0xQzJBbHVIN1U2Q0hjbVE0RHlTbXF3M0JkdXk2TGhjYnhETlNoZlJJSXJEZmlCY05xczNhSmc1T1JGRTcwaUFmY0pmQWIteW53NlQ5cVJybjZVSA?oc=5</link>
+      <guid isPermaLink="false">10a17cf66e6342eb</guid>
+      <pubDate>Thu, 17 Dec 2026 17:09:19 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Justin Herbert&apos;s Struggles Were a Direct Reflection of Mike McDaniel, Ex-Eagles Scout John Middlekauff Says &amp;nbsp;&amp;nbsp; Pro Football Network</description>
+    </item>
+    <item>
+      <title>Has Shedeur Sanders proven he can be the Browns’ franchise QB? | Get Up - BVM Sports [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmhjT3dQTklycnIwUEU1dHdOV213UzllQ3g4TDk3Q0IxS1dqZ28tSV9xV3FveTlPNzRLNlFOSDJrWjdVUXllcDFUbUluMXFlUzh4dGQzSHBWVlU1alFoNU9fYUpNcVQxekFWbTNYZERVVEZUYzJYZ2g1LUI0Y0hOV3owb0xYUzZ6Q25zSXpxcWV4aF9qSGlnUnJxRWFPX3pTRHNB?oc=5</link>
+      <guid isPermaLink="false">5da4d7e5be97bad5</guid>
+      <pubDate>Thu, 17 Dec 2026 15:26:19 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Has Shedeur Sanders proven he can be the Browns’ franchise QB? | Get Up &amp;nbsp;&amp;nbsp; BVM Sports</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders Faced Coach Who &apos;Absolutely Hated His Guts,&apos; Robert Griffin III Says After 16-for-16 Start - Pro Football Network [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGZDVmZfTFU5clBjZmZSeUVJckNiN1llS0xjNjZhNG9VQ3RqS3dqZTdkd3VIX2lHekd4WGtTcjRnc016MEJLY1BuY1R4OHRib3pTd19xaFgzejc5eXdlNlN4am9Uc0k5T3BWYkFUb21TREdFRVBOcVhoNDYzenFER3dZRDlaYXhZMUlzSzV4ZUwzTUhrMmJhbjRWVG1oWVFFZUE?oc=5</link>
+      <guid isPermaLink="false">c8262585c3bfdc35</guid>
+      <pubDate>Thu, 17 Dec 2026 17:37:35 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders Faced Coach Who &apos;Absolutely Hated His Guts,&apos; Robert Griffin III Says After 16-for-16 Start &amp;nbsp;&amp;nbsp; Pro Football Network</description>
+    </item>
+    <item>
+      <title>Shedeur Sanders’ 30-of-33 Game vs. Falcons Was No Easy Task - Yahoo Sports [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9qaE9iSThfVnE5N2hsUFhkNW9rajhpdGt4WE40cDJYdjFZTUY0T2JDNEtvMnRkT0dCMWFhYlZ5dnQ5YUNJVVB6Vm5VYWl6YTNXNHZqc3QyS3JfNHJ5LWRZOUVTY0FvOUZOdklRNlNYQ3B6RWtsYnFlaWs5VFgzVHM?oc=5</link>
+      <guid isPermaLink="false">145fc5350fcbcb14</guid>
+      <pubDate>Thu, 17 Dec 2026 15:05:51 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Shedeur Sanders’ 30-of-33 Game vs. Falcons Was No Easy Task &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Why Nathan Zegura Sees Shedeur Sanders as a Franchise QB—and How the Browns Can Beat the Giants - Audacy [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXFLeTh3c3QySVdpbmlIWWpnanhNVm9ES0RmS3NJZjFpaHVZUGhWS1NfaG1NbV9ZU2wzeVVsWGRpdjVpMW5FbGtqMFlXdUlPMXl2cC1xRXhScVdTeHU2NHc2bDdkQ0wtSXFFdjkzZlJObW5xV2JOYWhIRWlWTzBicEFzSVYyd0lNemJzZmNVQW41YzF0WGVCUXZFeFlwTDRudTB0aTBlRnJZeFBqNTY0a2hUU0MtZWJWMnRNcmlYY240WHZzdVZWbHpTTGtKa3hsX1RISnNwLWQ0dw?oc=5</link>
+      <guid isPermaLink="false">05b0649ac6db8f35</guid>
+      <pubDate>Thu, 17 Dec 2026 14:41:19 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Why Nathan Zegura Sees Shedeur Sanders as a Franchise QB—and How the Browns Can Beat the Giants &amp;nbsp;&amp;nbsp; Audacy</description>
+    </item>
+    <item>
+      <title>How Shedeur Sanders Has Grown Into a Browns Leader Amid Past Criticism of His Maturity - Audacy [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxOVVNRbjYySmx5VDJDcndUSWdQZ3BaajIzUnhpdjVVa0RFb2hCWGJEbGFyTXhfelZlbDVqbG1acHpBX2hqUl9YVnUtMVBVZGVrX19YMWpacnFabFpBUXlPT21Gano5Znc5czFOYTktQlpyTDBZU2RIRlpBTXpGYmYzdmlKQ2JOUHlWTVU0T1BJeDA4c2tsdFROMXRfd3NhOFNEckt2OHZxOUhkX3hMaHl1OHh3X0VONmlxc0QxMDFJOWtFY0N6WndOeTVTUDVKdw?oc=5</link>
+      <guid isPermaLink="false">6124feb0f18eec44</guid>
+      <pubDate>Thu, 17 Dec 2026 15:21:24 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>How Shedeur Sanders Has Grown Into a Browns Leader Amid Past Criticism of His Maturity &amp;nbsp;&amp;nbsp; Audacy</description>
+    </item>
+    <item>
+      <title>Why the Browns-Giants Game Is a Measuring Stick for Shedeur Sanders and the Browns’ Playoff Chances - Audacy [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNjM1WVhhVGx5OHdHVnBENEhLTGk0WUhSeVRTRGttbmVfVm9UcmVTeUY2LUd6b016bUVuRGFtRnFSc09kOVZUMXRqZHhxY1ZnZHRmbjVqM3dteXBmcUpGLU4tWm9zWEptWTlna0Z3VjhVS05zSGpmTGYxdzJvdC1LR21MeFowZG1tVjhLdzU2U1hjbE1SVXMyM1FjekhjcFFUNnp2eDRFdkRPVVNGSXVMNENNMjdMVlhGN1M4clR6ZndxSWdiQVAtbWNTNDlFYW41SU0zV0MteVhKV2NNbUE?oc=5</link>
+      <guid isPermaLink="false">fe9a83f5e710677f</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:19 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Why the Browns-Giants Game Is a Measuring Stick for Shedeur Sanders and the Browns’ Playoff Chances &amp;nbsp;&amp;nbsp; Audacy</description>
+    </item>
+    <item>
+      <title>NFL Fans Call Out Jordan Poyer&apos;s Fernando Mendoza Defense With Shedeur Sanders Comparison - Pro Football Network [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWEzR1dxcHZBdDBnbFV4dmVXQlhrTEx0VmJMVW0zQUp4ZGxLVEdKVUlEQXlnUG1oU3YwSW5yN1dTOWhPVTQzOFF5eGZINS1MUE5ZNXdESVg4U2U0dmZ5ckQxeWhPc2VIaTZRQUlmc3ZsMDVRMjdwM3FqRk5saWp1NFdHYloybWRCd2NTc0l2MnJaRE0?oc=5</link>
+      <guid isPermaLink="false">5c154222bab6fca6</guid>
+      <pubDate>Thu, 17 Dec 2026 14:16:03 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>NFL Fans Call Out Jordan Poyer&apos;s Fernando Mendoza Defense With Shedeur Sanders Comparison &amp;nbsp;&amp;nbsp; Pro Football Network</description>
+    </item>
+    <item>
+      <title>Justin Herbert, Los Angeles Chargers in spotlight after Mike McDaniel split | Pro Football Talk - BVM Sports [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxQTWxySjlFWnRiUnl3MlFQU1ZYMDZVb2RxUUhHQk4yUTA1SFlYX3BLR0d0NTVaY0hteEZoYk5QSjc2NTA2MkdxVVA5VkF5X2lxSlBMTXRqSVU2eWJjMXZCM3BScEh5TmNMY29KbG1WMnZleDA0U01fVVlydmRBQjhNNXROemEweW1pNGUzbkdBZHNWYWVUNm5wSmZDUE5OWmNSeXZiMUdPZUc1N1VwTF9pcDl1a21zNkNWRGhVYVB3c0RrREx5?oc=5</link>
+      <guid isPermaLink="false">cb0def72e7e4f091</guid>
+      <pubDate>Thu, 17 Dec 2026 16:43:09 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Justin Herbert, Los Angeles Chargers in spotlight after Mike McDaniel split | Pro Football Talk &amp;nbsp;&amp;nbsp; BVM Sports</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence Injury Update Puts Jaguars on Alert Before Pivotal Texans Game - Athlon Sports [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNWTRSaGZ0eW1wakQyUVZnY2FnZDRQZ2hzZk53aExSeXFmV0ZnaDJoV005MnRCZUlqeHp5ODN2cTJNUW1NRUJXYlFGSm5ueHg4aGRTWTk0LWNkVkhQRC1CSWtzQTJTWW5zTjhoQWhoa3d3ZGFPa3pqWkxJWFptaWVUOGtBM0ZLYk10MTdMRmRhWm9MLXp1aEdZTw?oc=5</link>
+      <guid isPermaLink="false">aa9b2f88eeb2b268</guid>
+      <pubDate>Thu, 17 Dec 2026 17:28:01 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Trevor Lawrence Injury Update Puts Jaguars on Alert Before Pivotal Texans Game &amp;nbsp;&amp;nbsp; Athlon Sports</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence Not Seen at Practice Thursday - NFL News | Fantasy Football - RotoBaller [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPQV9FOEROQXhxQTc1X3JwbS1sV0tXWFlWY0lMRGtVbkJBVUJpalMyWWVUQ3FKTzBqWnVQWVlocEhRdUk5RmdQSzRKUThOcDBZeVlrdG1ncDFiVmtxMkRkSEJRUF9DQ3lHMUVqdkxxeTY4dXpzUThtNzVUbWdfZEZ5bXdJZnJITGNmVHBuWGV1LUdSb0hJODhvbURIQQ?oc=5</link>
+      <guid isPermaLink="false">ef14a853756453a0</guid>
+      <pubDate>Thu, 17 Dec 2026 17:38:00 GMT</pubDate>
+      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
+      <description>Trevor Lawrence Not Seen at Practice Thursday - NFL News | Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Field Yates pushes back on Jaylen Warren as a lineup lock - ESPN [Jaylen Warren]</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjNPZjRFTnJGOUpJQVY0el93YkNBZ0ZtQ3g0XzJfa280c1duYmctZjRoSTVrMEJQMUQ2ZlF6RlNyNjNZQWNHTXJlSTF3YzFnMGF0c3FLNnR1eUZQVFBMYU1RdG85U1BPbVdsR29ZdmhTdUV6eTVZQ3NmQXloWmpIVDFsRkt5WTZsQ1BaY1BQdGduc3ZlYTB0QmQwRQ?oc=5</link>
+      <guid isPermaLink="false">229d5a24fc68fd2f</guid>
+      <pubDate>Thu, 17 Dec 2026 15:50:07 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Field Yates pushes back on Jaylen Warren as a lineup lock &amp;nbsp;&amp;nbsp; ESPN</description>
+    </item>
+    <item>
+      <title>Josh Jacobs (finger/quad/illness) sits out on Thu. - NBC Sports [Josh Jacobs]</title>
+      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHc1YU80cjNZNkpiYVFaYVlyUFdRbF90M0s2a2hVUEVYcGNFSF9mdHhtbUphQWtkTUFOMm5JMEpPZ2pkN1RMRkZJQ2dITXQyaTVUQ2dRbDVXdHJSdXN5RHNDdW1xWGhJd2NneWlsMC1vLUVRNTE4RzV2T3U5RVdmU0ZYOV9fb05OZnphdmI5bXpVMUVrc3prQ1hvcnJucGZDMG5BamlwVnNGb1NFNmpnMmZEOA?oc=5</link>
+      <guid isPermaLink="false">ef4c5055be09ca3a</guid>
+      <pubDate>Thu, 17 Dec 2026 18:15:30 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Josh Jacobs (finger/quad/illness) sits out on Thu. &amp;nbsp;&amp;nbsp; NBC Sports</description>
+    </item>
+    <item>
+      <title>Josh Jacobs Missing practice due to illness - Fantasy Footballers Podcast [Josh Jacobs]</title>
+      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpKZjFyVG5ZX18wTjdiOUU1ZDZ3eVhFNUxmOFNTRTY3eUx4U1RPSXE4MHhndm0wRE1fc1gyZ0d0eVAxX1d6aVZkNHFWc25kd2gxbC1Ea2cyeU5RbFg2QVBNRERkQmtfUWNGRTNON0VLNmRaUkwwZktreDR0VXlMbGpLOXNGd1JqVS1WZ0JndXdMN0JSQUY4aHBn?oc=5</link>
+      <guid isPermaLink="false">8c4c083cdd61ad82</guid>
+      <pubDate>Thu, 17 Dec 2026 18:14:35 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Josh Jacobs Missing practice due to illness &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
+    </item>
+    <item>
+      <title>Packers RB Josh Jacobs not present at practice before Week 15 amid three issues - Yahoo Sports [Josh Jacobs]</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPY25OQnlrSWtsb054Q2RHUFlmdGtpRFlRM25mMkFqWmNpRkNkUUNNLVBLREM5YjZ4aEJpbXpfbjRWa1MzRVdRWDVLZlNMSUw4VS1IaTdvMUpyNXlUREgzVk8zdVpldGZzYnRxWHJISmUxRDljUVlMNzVrcUN4ZU5CWEZwdVMxQQ?oc=5</link>
+      <guid isPermaLink="false">7b72f41f858bdd0b</guid>
+      <pubDate>Thu, 17 Dec 2026 18:24:00 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Packers RB Josh Jacobs not present at practice before Week 15 amid three issues &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Week 15 NFL Fantasy Football Start &apos;Em, Sit &apos;Em: Jaylen Warren vs. D&apos;Andre Swift - Sports Illustrated [Jaylen Warren]</title>
+      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYzVtSHBNNk5zVDQ2eW1PMHdMQ3NvbVFiRnFKWXVtVTlqOEtQWFZxdzY2VU5HV1BuR2VTZFh3Tm85cjNFXzJaWWVvWm1FZ195MGZfS2ZySzdkaWZWMDZ0Vmxnc2JTaXV6czhrb0Qzb3RGbnZvN1JXa0wwc3JvclZxRWEwM2VhNU1tQndnQzctRW9XZ1BxSGEzZzIyV21TVW1pV2N3NkdFRUFsNXFBY244a0NrU1lMS0ZMT2IzT1ZqbUQ?oc=5</link>
+      <guid isPermaLink="false">e4b89048e5b280d4</guid>
+      <pubDate>Thu, 17 Dec 2026 17:07:46 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Week 15 NFL Fantasy Football Start &apos;Em, Sit &apos;Em: Jaylen Warren vs. D&apos;Andre Swift &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Packers&apos; Josh Jacobs: Missing practice due to illness - CBS Sports [Josh Jacobs]</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOUG1UbXVoVHg5R1gwSXk2WUdmMGV6VUF2WENORG9HWWIxb1pFWHpsdTFPWGdxcmtRNlJwU2g1YmVCV3EzdjdVNXltV19mRDdaYXJrVzY3X2RRMUdjNjhhc0E2a29vMFR4VGVxQUY0dWg2YnlUTjQ1TjZmam5HOGxra1BmRWhMNEhsWWNoelZyS1JXdmgydFZmd1hfbGRjbXVLNGc?oc=5</link>
+      <guid isPermaLink="false">ac12ae01e03889e3</guid>
+      <pubDate>Thu, 17 Dec 2026 18:03:13 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Packers&apos; Josh Jacobs: Missing practice due to illness &amp;nbsp;&amp;nbsp; CBS Sports</description>
+    </item>
+    <item>
+      <title>Josh Jacobs Injury: Missing practice due to illness - RotoWire [Josh Jacobs]</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUlLOGVfTmVxaHhHLTNfaUw3RzVXRmIyTERJQkQtcTZ2ZnlBdEE4WTBZQU4wSWtkS1Q0QzhHTWRYOENiVmp1RHVtTkhhM1RnVVBQaEEtYlh3dk1rTWtvenk2a1dIRmMxUFVWakI0TGdaQ0tHMHpHMENQZXQzYVlzZzI2VUUyYkZ4WWw3aVpkY2R4Y21PZThTVTF0enhQVTBMbWZN?oc=5</link>
+      <guid isPermaLink="false">ef4971f844a3cd00</guid>
+      <pubDate>Thu, 17 Dec 2026 18:03:13 GMT</pubDate>
+      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
+      <description>Josh Jacobs Injury: Missing practice due to illness &amp;nbsp;&amp;nbsp; RotoWire</description>
+    </item>
+    <item>
+      <title>Cooper Kupp&apos;s Historic Rams Season Proves Jaxon Smith-Njigba Has No MVP Shot - Sports Illustrated [Jaxon Smith-Njigba]</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjcyQ09vektXUmRoTlhHdDNQTFMzTi01Vjk3TWJZcVByZU1rdk1Gd0ZremtOczJGMllGOFdVWTJwTG1fMGtxQW1EcHcyZTc5TWZJakFMZXQyYzFYUGdYbnNqTlY4c0VEQmNQMTM2ZGRLUHNQaWlVWGVfa25raXFtUWNhaVZvVmZFSlV2alRlWUg0Z1hwR3BVdkR4U2c?oc=5</link>
+      <guid isPermaLink="false">baac3f7f27c19e04</guid>
+      <pubDate>Thu, 17 Dec 2026 18:38:50 GMT</pubDate>
+      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
+      <description>Cooper Kupp&apos;s Historic Rams Season Proves Jaxon Smith-Njigba Has No MVP Shot &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Mind-blowing Jaxon Smith-Njigba stat cements Seahawks WR as NFL’s best - The Big Lead [Jaxon Smith-Njigba]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU1hcnBTXzk3WjhrRGhmNjZDa0RyaExXTE5yeHh0VFJtQkEwWk9nUkptb3ptQkwwQUgxSlVMSWZaZlp4MU9XRFRNdEFudHFZc2VkdWJpZGFzbDc0OHBHTnVCZ2xiSG41b240M0ZHVTZ1Qkh6OHZpSDhfamFXdTJsNExLeDdaTE5WX3dV?oc=5</link>
+      <guid isPermaLink="false">f9c71932b6c7036a</guid>
+      <pubDate>Thu, 17 Dec 2026 17:11:51 GMT</pubDate>
+      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
+      <description>Mind-blowing Jaxon Smith-Njigba stat cements Seahawks WR as NFL’s best &amp;nbsp;&amp;nbsp; The Big Lead</description>
+    </item>
+    <item>
+      <title>Jaylen Waddle - Fantasy Football Fallers, Bust Candidates for Week 15 (2026)? - NFL News - RotoBaller [Jaylen Waddle]</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2pUS1lQdG9laHZmUk5yYjhyZkF0XzlsQ2VCUHgtUUlMWFZQaWxQVC0wMERBWGdUVU9kRTIwXy1YX3lrVVFKYkJ0ZjBpUkVScjRPMVFUbWhUUHBadDV2Qk9Ia3F6OUNqNHYxZWJvdHNRdEdaeE4xY21tQ2cxb1ZuUHR6dXVJQU5zU3ZrNndDbWs0Y3ZiTVhkY0puTHFUbVhqZEtDRGNxVQ?oc=5</link>
+      <guid isPermaLink="false">90d54f8ce319cb7b</guid>
+      <pubDate>Thu, 17 Dec 2026 17:09:16 GMT</pubDate>
+      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
+      <description>Jaylen Waddle - Fantasy Football Fallers, Bust Candidates for Week 15 (2026)? - NFL News &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Seahawks Projected to Draft Indiana WR Nick Marsh to Pair With Jaxon Smith-Njigba - Yahoo Sports [Jaxon Smith-Njigba]</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2RKS3J1UXZFbC13T044VUpHenhacWU1Z3FNQk1DLVV0amduUjJBMllIYjRxTVFGRXJpZWxqc0FGbi1mOV8xYkVfRTNUQmVjc3lidnh3Qk9RMlVEMXk2OVVPUTBGb1l5Q3dJQkRmZ0pjVU5MbWhCNGFDLWhGZHg2WGJpRjlDTHRLNk5tNFpZbF9adw?oc=5</link>
+      <guid isPermaLink="false">c10843b5772cb925</guid>
+      <pubDate>Thu, 17 Dec 2026 15:26:36 GMT</pubDate>
+      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
+      <description>Seahawks Projected to Draft Indiana WR Nick Marsh to Pair With Jaxon Smith-Njigba &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Eagles DC Vic Fangio Must Slow Jaxon Smith-Njigba With Jonathan Greenard, Jalyx Hunt on IR - Yahoo Sports [Jaxon Smith-Njigba]</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNdG4zanJYOTB4N25VRzZaS1pUcDhGdWNBRGVlUTJqTUVNMzZ4ZXVtRHUySFl0M0hrU3hUOXhWNUotUWh3bXdod1ZsbUNjLWU5Ym9WSzZSWmpJYXN6TjhfZi10eFlRYmdtOXRnN18xUGl2VlZhTzZhQmdFSWxZdmU1b283eXE?oc=5</link>
+      <guid isPermaLink="false">be24e8ae4a7d5418</guid>
+      <pubDate>Thu, 17 Dec 2026 11:33:00 GMT</pubDate>
+      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
+      <description>Eagles DC Vic Fangio Must Slow Jaxon Smith-Njigba With Jonathan Greenard, Jalyx Hunt on IR &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Justin Jefferson Says He Admired Davante Adams and Wanted to Outdo Him - Yahoo Sports [Justin Jefferson]</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWpsZEk4QkJJbWZjOTNNVkIwLTVTanR6QWFfTjBvYS16M3NLSjZ1SkMxSEpRWFRFRU0tVzlycHFzYzRaSGFuV01BdmRFQkRDZFE4WHhta2liLTkxTzFnVF9ZdUNscms3U2hiNnR5R0tCNENHYU0zczY4YjZ0NzhuV01QVE9kSWtPWkgwTHZXT1pzNGNL?oc=5</link>
+      <guid isPermaLink="false">14907e6c71c49c38</guid>
+      <pubDate>Thu, 17 Dec 2026 13:30:00 GMT</pubDate>
+      <source>Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo</source>
+      <description>Justin Jefferson Says He Admired Davante Adams and Wanted to Outdo Him &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Xavier Restrepo Wired for Sound vs. the Lions | Mic&apos;d Up - Tennessee Titans [Xavier Restrepo]</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPc05lUF9sZndRNExlNUpGc0NVTFN5YUNkYnNKWWk5WXVnVkItVDlZUms5NXkzR1UwdUtFSmRHWHJQN3NqQXdway1SYlBXRnFvcjY5c2VGdE9fQUJ5MjVDY0VtWDR2enJPeHpnZFEwTUdSZWFXZUdUUXVpMUZ2dUZrSzNEVVNhd21GbVdsQjRseS1NMHhzT1E?oc=5</link>
+      <guid isPermaLink="false">3301417da5bbbccd</guid>
+      <pubDate>Tue, 15 Dec 2026 22:32:10 GMT</pubDate>
+      <source>Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo</source>
+      <description>Xavier Restrepo Wired for Sound vs. the Lions | Mic&apos;d Up &amp;nbsp;&amp;nbsp; Tennessee Titans</description>
+    </item>
+    <item>
+      <title>Minnesota Vikings receiver Justin Jefferson and Detroit Lions receiver Amon-Ra St. Brown - The Lufkin Daily News [Justin Jefferson]</title>
+      <link>https://news.google.com/rss/articles/CBMikwJBVV95cUxQLUVpa3dOR05jWnB2bG0xcHVid1g3aVl4WkNndDRMSGFzQ2NoU0xvM2QwT2Q1N3g3elFWVlhlNzlSNjlKM0ZNTXREVVp6OHhmWkVGQzNXN1oyU0lKYndGZjFrM0s4aE0tMkJqNGNhczh4RzU2alpQU1A1QkhIeWJVMjBQMWVLaEtKMlNmS25wS3Y4eUxnZTN1SE5FbEJxdWdXbjNtZjR6bXRrc1lVTDZRSV9wOG5EajRxZVVaQVp2bXB4ZUhJNi0zaEtkUFlMa2FiWlY4Ql9BUXhQby15VjBOdTk4NzNYMzcwemJsMGhOSEdxeFZiY2NoNjM2NXMtVVA5cVNHYWhVTXhFMTZXUDJmbzRzcw?oc=5</link>
+      <guid isPermaLink="false">43c3195b10cac6bb</guid>
+      <pubDate>Thu, 17 Dec 2026 10:18:15 GMT</pubDate>
+      <source>Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo</source>
+      <description>Minnesota Vikings receiver Justin Jefferson and Detroit Lions receiver Amon-Ra St. Brown &amp;nbsp;&amp;nbsp; The Lufkin Daily News</description>
+    </item>
+    <item>
+      <title>Limited practice for Tank Dell Wednesday - AOL.com [Tank Dell]</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHIycUNLdGFSMGgydFFHMkE1ekc4ZTltVjV1OFBsS0Y1UmZOWnVRb1pwM2RhaEFfRDVrZjM5Z08tWnFIak51ekhGbHh5bjU0WnVtNm8yWUl4NS00MFZ2Q1o4X0tUX054S2tFZE5LbUJUUDk2cENFbFZad19CTFJVOHZuT0NIZHM?oc=5</link>
+      <guid isPermaLink="false">7463b135432ed03b</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:00 GMT</pubDate>
+      <source>Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo</source>
+      <description>Limited practice for Tank Dell Wednesday &amp;nbsp;&amp;nbsp; AOL.com</description>
+    </item>
+    <item>
+      <title>Can&apos;t-Miss Play: Stroud&apos;s 45-yard deep ball to Xavier Hutchinson gets Texans into Steelers&apos; territory - Houston Texans [Xavier Hutchinson]</title>
+      <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjJlYUVTMkNrd2t1MVJ4cWp0YnM2ZjM5N2pkZzFKVHJFR2pmcEJPNjlDUXZXSTZ6YjhzbW5NZl9uZGx2V3lLb1ZzX3RiWk5DUTM1aFFEZnJLdlE3d2loUlVIYkxaUHo4QTZESTdiWFlpQUk4NmIwVFNkYjJWSUhQeFJyeWFmaHZMbVhoTG5jWU5aaFFBUGNFQ0g2MEJyNlVkSmlRal93VXpFZzZOZVBqbUV0aWlVMmFtSXpXRXdxR1NoNFZ6N0wwY2NLb2tJbENV?oc=5</link>
+      <guid isPermaLink="false">bbaeaea54cd50ae6</guid>
+      <pubDate>Mon, 07 Dec 2026 02:28:23 GMT</pubDate>
+      <source>Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo</source>
+      <description>Can&apos;t-Miss Play: Stroud&apos;s 45-yard deep ball to Xavier Hutchinson gets Texans into Steelers&apos; territory &amp;nbsp;&amp;nbsp; Houston Texans</description>
+    </item>
+    <item>
+      <title>Chig Okonkwo or DeVonta Smith or Jalen McMillan or Tony Pollard: Who Should I Start in Week 15? Fantasy Football - RotoBaller [Chig Okonkwo]</title>
+      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPck92WHk3dTkweWpyZjF4bDY3MGk5U2dFTDM2Y3J2WXhIMG83dVZubmxybElkbG5XNTJxekxETXJZZEFNTFVxcXFfVkxCakkyQ0V2RnVPaTNjLXh0Q0tNZ1l5eGtLXzBqQVowTHRZSjJwbGhTNDRubFhiTjBfdzFLYUtISVZud3BhSm5YZkNrczd2a3A1U2Fxdm9lUFdpZW9aSTNhalM4VEFra2VyTHVYZEIzNXR6cGVfaXVUTXctbzJlM2loZDE3TGVxWFNYRHlac2JvVXBjdWw?oc=5</link>
+      <guid isPermaLink="false">546d68fb2a052445</guid>
+      <pubDate>Thu, 17 Dec 2026 04:17:42 GMT</pubDate>
+      <source>Google News: Okonkwo, Fannin</source>
+      <description>Chig Okonkwo or DeVonta Smith or Jalen McMillan or Tony Pollard: Who Should I Start in Week 15? Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Harold Fannin Jr. targeted nine times in Week 13 against Bengals - Yahoo Sports [Harold Fannin]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamZDZDZCUGNGUjRyT0NJS0ltdzQxQmxIZW5YOW5LeGpsdHI4QkczSU1aSkVJVHk4a3ZuQmFKTURVcjZfWTgxZWN0cExCcElXdFNhc005Y1RMZXJ2UjhmVjN1ZHVBYkt3Tm44OUdvNVdFNTZDV2EyVEJKdlJwcE9keWVuVC0wM2ZPcjYw?oc=5</link>
+      <guid isPermaLink="false">93c55d18c1c97478</guid>
+      <pubDate>Mon, 07 Dec 2026 01:09:00 GMT</pubDate>
+      <source>Google News: Okonkwo, Fannin</source>
+      <description>Harold Fannin Jr. targeted nine times in Week 13 against Bengals &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Bills sign former Patriots safety who was released off IR - Buffalo Rumblings [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3YxaEJhLVFyTFFjYzhodVRZS1VOdE9QTE1jWFNaZWEyTlhVc2Y3TGxFdE1EME9jT1FhYmhNZHdES1lYWTFhTEoxdTItUHc0X05BZTd0bkh1UFFlUXl5MnZZOE1KMkhkUDJVRDQ4X2VOS1ZDMDIyZmQyS3lCbEJKMWd2SXA1NUp4ZW1ZaWN0TUdZLUtsZzBnOUN2Ny1qTG41MGc?oc=5</link>
+      <guid isPermaLink="false">b0bdb6f473b51491</guid>
+      <pubDate>Thu, 17 Dec 2026 14:51:15 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Bills sign former Patriots safety who was released off IR &amp;nbsp;&amp;nbsp; Buffalo Rumblings</description>
+    </item>
+    <item>
+      <title>Bills add notable special teamer to practice squad before Bears game - Buffalo News [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxORGg3S09OMlVZaXhaMHF0MzQ3YzhIdDAzdzVkdmNEZi1OblJoY0R0Y0xiRVJfODRfbDRHV2dVMFZ4blpJbWE1ZWthZWx5bjZaaGNMT0dEX2lOUkZYN2pSNVhvcmJBREUzR1BfZWk3TTE3Mkhwa2tUdENhaUVCemdYUW9VMUw2eGN2VEZjUnp4Mk43QVJwajlaV1NaVmhkWU1tLXgxTVBn?oc=5</link>
+      <guid isPermaLink="false">e575a1f7dc199419</guid>
+      <pubDate>Thu, 17 Dec 2026 17:10:00 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Bills add notable special teamer to practice squad before Bears game &amp;nbsp;&amp;nbsp; Buffalo News</description>
+    </item>
+    <item>
+      <title>Bills Quickly Snatch Recently Released Patriots Safety: Report - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEtiMlhxWnJnbjBWNy1wMTh1WkxiZ1ZCd1hyODRUSW9yZ0EyMVFFOU5yWWF0VmtnSGgxRzkyRUZBOXR6dVRFM2I3QTRkX2lIZ2pfb215UnAzdzI2cVRaanVkeDZ1a00xbWlXcUl1RENlRnpVY0xuMUhYRmlQSDFNVFVTMDhYVDNYNmRtNVk0ZlE4NHRCR2c?oc=5</link>
+      <guid isPermaLink="false">9cf760cf7ecd440f</guid>
+      <pubDate>Thu, 17 Dec 2026 17:33:28 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Bills Quickly Snatch Recently Released Patriots Safety: Report &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Bills sign former Patriots safety Dell Pettus to practice squad - Buffalo Bills [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOb20tcDNwNERzX0l4anM2YWRVb1lxMkJnQklvRzRpT3hsWWdSOVVoNjdOQUdrWkx4RUFqdnlUR2pHZF9ScXJyVTlEdnB0Y3Z5RVo3WUotU01ZTjhDQk9XNnNOTGljZFNENDVBX2JrRUVSS2J4bmdDSEpUYWpXWWpvZmJkdHdaYVFQSUlTMXdjMEg1a3ZPa3Y3TE5iY3VKZw?oc=5</link>
+      <guid isPermaLink="false">6b39ac46e039bb30</guid>
+      <pubDate>Thu, 17 Dec 2026 16:33:57 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Bills sign former Patriots safety Dell Pettus to practice squad &amp;nbsp;&amp;nbsp; Buffalo Bills</description>
+    </item>
+    <item>
+      <title>Buffalo Bills injury report vs. Bears | Week 15 - Buffalo Bills [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTJPQUNrMkpsZXE4R2RDelNnQk42eWNWZU9zeDF0MkRtZmo0MlhsWEdyREJXc2J0Z3FzSWdFSV9FaFZMM09JcG1xTnFEcm9TbXJFcGh3RHRhQ3BuLVVsZEc1VV9vRm5IeXJYTlJfYndUR0tDcXI1R3B2U1RlQ3h5YklvR08?oc=5</link>
+      <guid isPermaLink="false">d5bba26b8faee930</guid>
+      <pubDate>Thu, 17 Dec 2026 18:24:18 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Buffalo Bills injury report vs. Bears | Week 15 &amp;nbsp;&amp;nbsp; Buffalo Bills</description>
+    </item>
+    <item>
+      <title>After Key Injuries, Bears&apos; Run Defense Can&apos;t Blink vs. Bills&apos; Josh Allen, James Cook III - Sports Illustrated [James Cook]</title>
+      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHR0d0JVSTRVVGYwMDdxREc2RnJhbnI5X1Z6R3dEQXp2NllXaXd5dUZTYmFCdEVGNDhMdkNrYWpKeFdHdVlyM2UxcXNQNDAzTzZjZG50V1lIWXZ6Ylkxa3ZhelQta3J1Q3NXWmp6ZFdBamlxMlFWWENITVNsLWwxN21icDRhVURRaDU2UHpYOHpSZkxfSEJTb2R0ellST2pZQmtoYjBmcmFYcFp5Q3lqdkMwYXcxUkVI?oc=5</link>
+      <guid isPermaLink="false">49ff222493e5090e</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>After Key Injuries, Bears&apos; Run Defense Can&apos;t Blink vs. Bills&apos; Josh Allen, James Cook III &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Trevor Lawrence Injury News Could Have Major Impact on Bills’ Playoff Standing - Heavy.com [Trevor Lawrence]</title>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxObV9ocnFKdVBfOTFWZzZrTVYzcU1VbW9BMGtZTnlFMjgxMFZoMlhRazVYTWIzNEpFNTh0ZS1IQmlTVHlIdUVKT0NNWXRiYUFpcnRnR0w4N2IxYXBrZllGNXdsWDZCdkZJbWtHUW41MEQ1TVJVS2xHNm9JU2hNalFNbTktcVFYY3cwWU5ISVoxYmRfUWhDYXBqUUVtNUJrVjA0RGFvMm5FZEViZHY0SnlBOTM4QTU1bkkwazZkSWJn?oc=5</link>
+      <guid isPermaLink="false">f23954737ee00ee0</guid>
+      <pubDate>Thu, 17 Dec 2026 18:20:10 GMT</pubDate>
+      <source>Google News: Buffalo Bills</source>
+      <description>Trevor Lawrence Injury News Could Have Major Impact on Bills’ Playoff Standing &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>‘Absolute Nonsense,’ ‘This Is Ridiculous’ — NFL Fans Slam Browns Insider for Urging Cleveland To Pursue Another QB Despite Shedeur Sanders’ Success - Yahoo Sports [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHh2bzRWeUtuOHlpaHR2VVZFS0dhYmNMQ21hdFZVZk1BbFpUQTFMcTdvVGJGZUhRMTdkNnFKY0ZUSjFBTy1TbHpyRi1nMHlvY0syNGFBZW5YRXdrMzZrQ01XdjVHeXNMZFptb3libVI1OERxNk1RdFlNOWYyNElyM0d5NjRYcEk1Skw2bmEwT1pfemVo?oc=5</link>
+      <guid isPermaLink="false">ed5050a6caa3b7ba</guid>
+      <pubDate>Thu, 17 Dec 2026 18:35:40 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>‘Absolute Nonsense,’ ‘This Is Ridiculous’ — NFL Fans Slam Browns Insider for Urging Cleveland To Pursue Another QB Despite Shedeur Sanders’ Success &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Giants’ Jevon Holland listed on injury report for Browns game with 2 ailments - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPXzlzYjNUa3JqeXljUVJCSGdPel8yamJ0ckk2VDNjUFc4RFM2M1BMOHNTQmpRTFBxMGZzZTN6MFhfYUhUUldYYWdwaXByQUswRDljdHJJN0JJTU1nb2xmbmJnS3pKTXk0WTQ1RDREUWxiYXpTc3NXSVpPcDRwekc5QURFQ3hKZ0ZMaHN0TFlvbkU?oc=5</link>
+      <guid isPermaLink="false">efcdf4580d961f41</guid>
+      <pubDate>Thu, 17 Dec 2026 15:32:04 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>Giants’ Jevon Holland listed on injury report for Browns game with 2 ailments &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Browns Shedeur Sanders’ Future ‘Competition’ Revealed - Heavy.com [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOM01hYmNFVEdjU1B2NTMzUEg3V1R4blVTMW5tN1Z2MWRYSmphQXRpNVB2bXJ1V2FlejVBNlZ2QnRPeG5IeHpGejdHY1VXenVpRTFYaVJKblBLTUpTaDFtcnpZc1FVTUxWNF9VMlROY3Z0NEZUWkp1TkFZdnVRYW5CTnU1dEx6MXl5RFo3QlNKcl8tYzFOSmhhdnFJM1l1QQ?oc=5</link>
+      <guid isPermaLink="false">dd94ce4b99b955b7</guid>
+      <pubDate>Thu, 17 Dec 2026 18:09:00 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>Browns Shedeur Sanders’ Future ‘Competition’ Revealed &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>Can the Cleveland Browns protect Shedeur Sanders against the Giants&apos; dangerous pass rush? - WKYC [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiuwJBVV95cUxNMWNGUWMyWnExLTJ2NGtiX3dZOVRrNFZaWml0bmJlN2hoVktjLXpTbk9ja2RrLWpSaFk5VlFFV1h2Nndid2EyWTJ2c0xvazZqT2pCNzJkQ2loeWtvQVVBaFZPN19NTkVhU2RHb05XQXNBUjljVjNZV0dlVHhmQ0JmQ3NFRW11d1hUMjNCNXYtcjBRY3dGX21FOHRrYnpXM2NCOVEzdXMxUFR1TlVpRGlsc0VMbDRIazVVQkczWGV4aUlzV3N6SnFKNUNValBFeWs0VG5qU25OY1JQQURvVkt5dUhSczZLdEZfZmRuUWNVSGVqZFNqOFhiTTVfcmNQX0xJM09JalJrQXFIcDB2ZFVkQ2sxQTMwQTAwaUFQUHRIamQwNnMzNHp4TVJORk5DcmJaallOdFZIZG5lUzg?oc=5</link>
+      <guid isPermaLink="false">87f028f074109bf9</guid>
+      <pubDate>Thu, 17 Dec 2026 16:09:00 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>Can the Cleveland Browns protect Shedeur Sanders against the Giants&apos; dangerous pass rush? &amp;nbsp;&amp;nbsp; WKYC</description>
+    </item>
+    <item>
+      <title>Former QB Notices Something Different About Shedeur Sanders - Browns Nation [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQODh5OG9uWEN0YlE5VXdBdzAzZENGQXhoMUFfZGZjZTRuOTdfbl9pdVp6NUNaRHphanRzNGpVbXAzczc5RXdXeUV3UkxlZjFPUkdTVHFXM05KMHRpbHVQTWx2NGk2U3luWDM5dHJlNF9FRF9xODBLM2hUd0tPOVpKSUszSUNYbGd4STNUSGFRUi1ZTDA?oc=5</link>
+      <guid isPermaLink="false">af019c2073bb6601</guid>
+      <pubDate>Thu, 17 Dec 2026 12:28:56 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>Former QB Notices Something Different About Shedeur Sanders &amp;nbsp;&amp;nbsp; Browns Nation</description>
+    </item>
+    <item>
+      <title>Browns rumors: Shedeur Sanders QB1 hype growing, and it’s not just coming from Cleveland - ClutchPoints [Shedeur Sanders]</title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFN0a1Q3RGs4NEthZjRHVnp3NkdGS0ZBYmNNWkNUZ01OVTA0SlV3R0Z5Znh1QW9fNWpCRWpCeWhTeHlndzJuU2xwblNMNmFEWnZrNndJYUJDNGUxR005VkY2R21GWmV0aTZEVjFhYmRxZWJfV2hwaGRINGFWLUxTa2ltTm0xUUNsY0JsYVJVTEo0dS1SN2dyS2xnVF83MG90QlU0VDE3S00ydw?oc=5</link>
+      <guid isPermaLink="false">81f870bd0a36ec90</guid>
+      <pubDate>Thu, 17 Dec 2026 18:14:36 GMT</pubDate>
+      <source>Google News: Cleveland Browns</source>
+      <description>Browns rumors: Shedeur Sanders QB1 hype growing, and it’s not just coming from Cleveland &amp;nbsp;&amp;nbsp; ClutchPoints</description>
+    </item>
+    <item>
+      <title>Former Patriots TE reportedly signs to practice squad of NFC team - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXg2MWxJRVJHa1NaU1NWOXF5ZXEyLVV6TU9ZQlR2TGROM3FwVzdjODVNcW5pUFBYSW9FajU4ckxBLXR2NmRaTFlUTDRDT3VOQ0Jzd2l0Z0NkODVDcGt0cjhvdFdDY25fMFVBQXVoTkUxTHhnZEJ4ZFdIUE5sY1dDQzBoYmkySW9wZzBtVkQ2ZTlRQQ?oc=5</link>
+      <guid isPermaLink="false">9f86ba6dba585f33</guid>
+      <pubDate>Thu, 17 Dec 2026 16:31:28 GMT</pubDate>
+      <source>Google News: Green Bay Packers</source>
+      <description>Former Patriots TE reportedly signs to practice squad of NFC team &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Fantasy Football Start or Sit: Can Chargers&apos; Justin Herbert Continue Success vs. 49ers? - Sports Illustrated [Justin Herbert]</title>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZ6Q1hnZlpfS21rQTJuSGQ2bnJNdDhIT3BteDNpeTNwelBiYkNyNWRTbFJacUc1c3BRek5aMnZVbUZ3MDJHbUphQm16OENacTRyLTdQWGlhVzFEVUlQM1NTUnRrX2NFbHVKMVlZSUpGd0NnYWNGcWZuR3k1SHUxWlBVRnFkQy1Qb0VlaUsycVl4V3FkekthaUhXTld3SDhUY2pmbFlTUlVOWEk?oc=5</link>
+      <guid isPermaLink="false">100939aed089fc79</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:01 GMT</pubDate>
+      <source>Google News: Los Angeles Chargers</source>
+      <description>Fantasy Football Start or Sit: Can Chargers&apos; Justin Herbert Continue Success vs. 49ers? &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Rams’ Myles Garrett back on injury report with knee issue before Cowboys game - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzdLT3dDdVg4LVRDSldkVEVFYU9rRUFvLWtHV3o1Qll5Skg3emhGcWxNd3UxYklzM1prYUhJZXZJVDhlRVNqZ1cyRkhvakdtV1RscG5XZGZtVlZYZ2R4eERYM19UODVzNFdLZjFNQ1R0XzdVZmQ0SzRacE50OVRqdkdNNmlhajFYZ2pv?oc=5</link>
+      <guid isPermaLink="false">1b33209a4f7a9b2e</guid>
+      <pubDate>Thu, 17 Dec 2026 14:10:25 GMT</pubDate>
+      <source>Google News: Los Angeles Rams</source>
+      <description>Rams’ Myles Garrett back on injury report with knee issue before Cowboys game &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Lions vs. Vikings Final Score Predictions: Our NFC North beat writers are split on Detroit&apos;s chances without both starting tackles - A to Z Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMihAJBVV95cUxOczIxU3ZyakNSTFhiZXBybl9BZGl5WFdTTk9acWdsaTNrMkRrbEpoZHZnaTJXaTJ5VTAwTnpVS3NoQW9OcWpZYjZVY2RhR1VUM0hxMFZWbWpuNWVndVZPLTJfWjVaSkZnMl9DZGt4Nk8zOVpzYkZSUlhyZjBMeHJqV0dhVUZmQ01ZX3E5V1Y2YTZjQjE3SEk3QU5wam90eW5XTWw2Xzc2ZFRyUkpxVTczVXQ5RmhpTDEyWXVINGVzbF9vXy1JbTM3TG5xV2U1NkN3M1BNOHRocGlWWWhuOENZd2dBQ24zb1c1Uy0yeXF4eHpiZ2RTRENQZGdreUwyOXB0V1Q1WA?oc=5</link>
+      <guid isPermaLink="false">b872e56e12b659e2</guid>
+      <pubDate>Thu, 17 Dec 2026 13:45:00 GMT</pubDate>
+      <source>Google News: Minnesota Vikings</source>
+      <description>Lions vs. Vikings Final Score Predictions: Our NFC North beat writers are split on Detroit&apos;s chances without both starting tackles &amp;nbsp;&amp;nbsp; A to Z Sports Vikings-Lions First Injury Report &amp;nbsp;&amp;nbsp; Daily Norseman Vikings-Lions injury updates: Will help arrive for ‘Sunday Night Football?’ &amp;nbsp;&amp;nbsp; Star Tribune</description>
+    </item>
+    <item>
+      <title>Traded Vikings Edge Rusher Sees 2026 Cut Short - Vikings Territory [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPakMxZG10THd4SWxVSUlZbjFzeW1MOEN2REg4S0NZckhvdDZKU1ZlQ2g2VUJuSGNpMG1Bd3ktelVZZmwycWNwMXBfV1lFd2p4SUdmSUJEUnpjNlRUMENicEgwaFpQSnJYR2JRM3BFM1lsQW1fMVpTSGVkeWdhVDhtdkwzbnpfS3Q1d3YwZGRndnZfcHNQdUZkVEZ5aU9renFWREVqaDdLc2F1ek81X19MSU5B?oc=5</link>
+      <guid isPermaLink="false">8e712759a7510467</guid>
+      <pubDate>Wed, 16 Dec 2026 22:10:00 GMT</pubDate>
+      <source>Google News: Minnesota Vikings</source>
+      <description>Traded Vikings Edge Rusher Sees 2026 Cut Short &amp;nbsp;&amp;nbsp; Vikings Territory</description>
+    </item>
+    <item>
+      <title>Vikings-Lions injury report: Isaiah Rodgers and Myles Price return to practice - Pioneer Press [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkhUMTZaRFM3SjNiUVp6cnE1bU1WdW50QXlGWm9BLWM1MzZDVGdzODBKQVpvNVlfVjhYal9QWmFkZzBhMWRjZF93VkJPUzBNTS1INGIwWTMyUUItSm0xeHpIdzB1NGphay1fTld2M2xrT3EwTGhNS0Z2dUl0TU1aWHViRXBrMnNnc1YwQld0U3NVMWdfOXB2OGlfMUhEcE04VTVMS1VXRW5FMGtiaGUtZ2M1cy1RRGhNVUtZ?oc=5</link>
+      <guid isPermaLink="false">85b1054971f8f859</guid>
+      <pubDate>Wed, 16 Dec 2026 22:51:12 GMT</pubDate>
+      <source>Google News: Minnesota Vikings</source>
+      <description>Vikings-Lions injury report: Isaiah Rodgers and Myles Price return to practice &amp;nbsp;&amp;nbsp; Pioneer Press</description>
+    </item>
+    <item>
+      <title>New NFL mock draft has Patriots selecting a replacement for Christian Barmore - Boston.com [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxPYS1aclFaY3lUai1CR2pkWGVUWWdpb2RhdXd0TVNyeU53NW5TVXNfd01PUE1UVGJYdEFZU3Z1OUxieFNOMW9DMHdCYnVYd3pCYnlucWsyNFRaM3VWZkxEQ1lrMl95NlNVTUxWUC12R1pSQXVfOXVRUUI5b2thbXd6S1M2ZVhxb2d1amUtUldBX0JkOGdwYXE5eW40N09aNlFYYkRfTDltQU9DZGxnYzBadnkxWmNsY0o0RmNDRjhlenNMeWlKVnFmYmlLVQ?oc=5</link>
+      <guid isPermaLink="false">979f4b9406c150b3</guid>
+      <pubDate>Thu, 17 Dec 2026 14:42:00 GMT</pubDate>
+      <source>Google News: New England Patriots</source>
+      <description>New NFL mock draft has Patriots selecting a replacement for Christian Barmore &amp;nbsp;&amp;nbsp; Boston.com What TreVeyon Henderson return, Christian Barmore waiver claim mean for the Patriots &amp;nbsp;&amp;nbsp; Pats Pulpit Milton Williams&apos; candid slip might explain Christian Barmore&apos;s decline with Patriots &amp;nbsp;&amp;nbsp; Musket Fire</description>
+    </item>
+    <item>
+      <title>Giants to sign recently released 25-year-old former Jets, Titans CB - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmM2VlVPTVVZbnZGVzg1cXJrRHdFR3ppVkx2Y1FNb2E1NnZOWXdCc3dFeXlLYldGZm5LeERjSll3QTYtT3Z3QTFXWU5nWnVLX3NsaHBqMmFkRDhNUEFDUWx3bWNoT1ZDNE1nQU5IcUN2M3RVanhleXlCMTFtU2R0SGZuWGJhSVlKcjlwV21n?oc=5</link>
+      <guid isPermaLink="false">5fd1db23645c6d30</guid>
+      <pubDate>Thu, 17 Dec 2026 15:11:43 GMT</pubDate>
+      <source>Google News: New York Jets</source>
+      <description>Giants to sign recently released 25-year-old former Jets, Titans CB &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Giants Reportedly Adding Former Jets CB Jarvis Brownlee Jr. to Practice Squad - Sports Illustrated [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDhXTXpqOWY5SFRRdklFdjJFQ0YtR1h6b2xjdGlxVF8wMTNBZ2hDd0REaWZibEdSczllT2RLcUU0X2JYdy1xRWJGS1kwSGptMXN1a21FenVlU1diaExHbWNHbXFYYWlUaGc0Y1J0MF9hSlhTRDI3NDNyWEdHN0I1NXAzS1FHT0RIV25UUkd4czd5SzJPamk5SjRnd3ZXOU9UR2lrZC1R?oc=5</link>
+      <guid isPermaLink="false">269172d12d925df3</guid>
+      <pubDate>Thu, 17 Dec 2026 15:56:19 GMT</pubDate>
+      <source>Google News: New York Jets</source>
+      <description>Giants Reportedly Adding Former Jets CB Jarvis Brownlee Jr. to Practice Squad &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Why Drew Lock Went On Injured Reserve &amp; Other Injury Updates From Mike Macdonald - Seattle Seahawks [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXZBZjJoT01pSERzbjd0VktyOGpVYlJBX3FNc3d6bEJZRkpIZGlDVzFhY1FkS0s5SUhZLXpKeHAwVzBpbGVtTFEtU0lXYThQUmVCUTNYczVjT1A2UnB0cnRBQ1loQ2RkMlg0ZWhNYWxTSS1oYVQyeW1sTkFGZ2NzcVlhVEZUc0Y5ZzlUYVBzTS1Vd2t0ZXNPS2dsVXNlS0NDUXRLNUh6Q29TaFZ2?oc=5</link>
+      <guid isPermaLink="false">4e49bf8c34d22bf2</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <source>Google News: Seattle Seahawks</source>
+      <description>Why Drew Lock Went On Injured Reserve &amp; Other Injury Updates From Mike Macdonald &amp;nbsp;&amp;nbsp; Seattle Seahawks</description>
+    </item>
+    <item>
+      <title>Week 15 Injury Report | Titans vs Colts - Tennessee Titans [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE43dG9XU3VqMGY1Zkl5NWxiSFpfNjJ2Q1luZndkT2ZzZnFWbzRnZW1tMW1IQmRmOTFaQW5mWEhEUk01QWRBZ2oxZVNrVFhSRW1OSUp2bW45eEN3VG1MdG1LQmZHWDhsQTh3aV9FaDM3TExVc0pIWnBmbUhMZHB1a1E?oc=5</link>
+      <guid isPermaLink="false">5462b74035c0a734</guid>
+      <pubDate>Wed, 16 Dec 2026 21:21:46 GMT</pubDate>
+      <source>Google News: Tennessee Titans</source>
+      <description>Week 15 Injury Report | Titans vs Colts &amp;nbsp;&amp;nbsp; Tennessee Titans</description>
+    </item>
+    <item>
+      <title>Commanders&apos; first Week 15 injury report gives Giants hope in NFC East race - GMEN HQ [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXFlbUk3aUZ0SW14RmtKN1doNHNIcGVhWGJlT0MzaTZQaFdyTGJqM2FjOTVMb2lfdTV2Vk1kWTRKVXJpV00wOHo4VWJjTnlPYUFkUDhCNGk3Y2ZYd0N5UTFKbmJXWHZiTlg1T2VHbmozYlZDZ1hudTg5d0stdFpkTUYwMjRwV1JkMjg5Y0hyMkpEUlZWRFF4aUNqY2s2WU0?oc=5</link>
+      <guid isPermaLink="false">5d7b9a3714d240df</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:01 GMT</pubDate>
+      <source>Google News: Washington Commanders</source>
+      <description>Commanders&apos; first Week 15 injury report gives Giants hope in NFC East race &amp;nbsp;&amp;nbsp; GMEN HQ</description>
+    </item>
     <item>
       <title>Giants’ defense will be tested by Shedeur Sanders, Browns’ short passing game [Shedeur Sanders]</title>
       <link>https://sports.yahoo.com/nfl/articles/giants-defense-tested-shedeur-sanders-130000491.html</link>
@@ -8959,654 +9607,6 @@
       <pubDate>Mon, 14 Dec 2026 01:08:49 GMT</pubDate>
       <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
       <description>Chargers&apos; Justin Herbert: Season-best outing after McDaniel firing &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Shedeur Sanders has an outstanding first half; Browns in control – Terry Pluto’s Halftime Scribbles - Cleveland.com [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakVmcnUzdFZaZ2d1RG5MMWJmZVBxWHlhMi1hWVR6R29MM2xPODdxWjF0bk9CMUFGWmtkU25qWW1FblY4NHNZYWNmWkJfNXRUcmFFMy1rVTh0TGFENllqejA5V3ZpLW9QRXBNLWgydVgyRnVYR0pId1RHSmszcDcxR0FWb3NpbmUxc2paWndTWXVncGxsNGQ2NXRPMVd1MkkzM3dZcUdydlQ5NGVNajIyRS1iZUdxbGNldzJIX1JHWHlWSHNnVXdsbA?oc=5</link>
-      <guid isPermaLink="false">4003e43c519aa27a</guid>
-      <pubDate>Sun, 13 Dec 2026 19:23:00 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Shedeur Sanders has an outstanding first half; Browns in control – Terry Pluto’s Halftime Scribbles &amp;nbsp;&amp;nbsp; Cleveland.com</description>
-    </item>
-    <item>
-      <title>Justin Herbert, Chargers aren’t missing Mike McDaniel one bit with 2 early TDs vs. Raiders - Yahoo Sports [Justin Herbert]</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlYzcTkwaFY1VGlLTXZGRWp5bkQ1ZXJlak1Fc2NFc0JZUkFvQWxOVTY1Qll4cHJEYnBzWjlwa3F5UE1DdFZKNjN3Nkd4RURtQ0VncmNBR25NVmlPQlpxUlFrVndHUGFYeXVrMTJJMWpfaEp1RGFpdFV5YmttTVp0WURxTEtNZkRHT25n?oc=5</link>
-      <guid isPermaLink="false">a978290f6fefa088</guid>
-      <pubDate>Sun, 13 Dec 2026 22:49:55 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Justin Herbert, Chargers aren’t missing Mike McDaniel one bit with 2 early TDs vs. Raiders &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Hall of Fame coach says Browns have their QB in Shedeur Sanders - The Big Lead [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQekZnYzlpSXNQMzlfeElncDVKUWNCcENZRThxZE9oekYxNlJtZUVpRkxGZnZnRW9hUWlMNFFxcm9MRk9iZjRVX04ybXlfTzVJTnRGbmROSU1BcXlXM0ZkYmJmNmoyc2pob3ZOYkpLLTB0dVIwX0trOG5GR244bDJxVVFBWW9XTTYyaHVGem4td0VMcEk?oc=5</link>
-      <guid isPermaLink="false">0c3f64fb7e322e92</guid>
-      <pubDate>Mon, 14 Dec 2026 02:13:39 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Hall of Fame coach says Browns have their QB in Shedeur Sanders &amp;nbsp;&amp;nbsp; The Big Lead</description>
-    </item>
-    <item>
-      <title>Shedeur Sanders &apos;Happy I&apos;m Back to Me&apos; After Leading Browns to 2nd Straight Win vs. Falcons - Bleacher Report [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxONjBTTlNDRjcxaUtYTEZBckxrblc2SWN3dVBKeV8tV3F2NUM4VHZXY2R4YXVnUlVDMnQ2QVlnMF9kWWs1U19nc09NNlgzekNyU3I4Y01XekQxNkJONVhjeDBUczdLMEtSQmRublBLQlIzTHRRTjVwMERFSjctc2YyV2g2c0RBTmsxSHpJaDFXa0prR3ZNM2FMV29YUDF0Z21UMHpVYnROUlBGalNSMFQzOXZtNXZDYnNzRXR2SGpMeWNHdTVW?oc=5</link>
-      <guid isPermaLink="false">7bad58f88b594997</guid>
-      <pubDate>Mon, 14 Dec 2026 03:11:15 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Shedeur Sanders &apos;Happy I&apos;m Back to Me&apos; After Leading Browns to 2nd Straight Win vs. Falcons &amp;nbsp;&amp;nbsp; Bleacher Report</description>
-    </item>
-    <item>
-      <title>Shedeur Sanders, Raheim Sanders Lead 4 Winners and 2 Losers From Browns&apos; 27-13 Win Over Falcons - Yahoo Sports [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNWE13OVRsOU5vd2lzeUp4bkRJRHVERTVocS10RDBuZllrdUFya3Vfb1kxdW43dFdmd29uajFlVjRJNlFpUXR2RXQxMDBXUjAybmoyZFJrSTJKNVZPU1BCZ3VqM2JJMllBWW51aW5SVE5EcHJaWXRna2FIVFNjMHU5TVp3YXJoRkw4cFdXalN1LU9UZw?oc=5</link>
-      <guid isPermaLink="false">a73fc59dbfa18269</guid>
-      <pubDate>Sun, 13 Dec 2026 21:47:40 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Shedeur Sanders, Raheim Sanders Lead 4 Winners and 2 Losers From Browns&apos; 27-13 Win Over Falcons &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Don’t let dreams of Browns QB Shedeur Sanders’ future distract from the special season in front of you — Jimmy Watkins - Cleveland.com [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLVE5aFJnWU5lNV91MWlRelhZMEVWVU90NDF5Q3I1Q0FTclVuZnhLR2w2dFlKMzhjaW9WdXZjemVJN3R6c1k3TjAwV2FXVlFGREREVHNJR0ZhTjlOdWtoM3dadWlCVXRFZlNhUDJsamxmZjI4N1lZNDVuU3IyZTlETHB5WGw2UXFPR1VnVXp3aTFnTzNXdFhNb3lldWFCYlpCQkFJVVUwNTItZUozTHUyY1lzY3BUWHg1TWFTTlo3eXhpXzVEa1E1b0dWMFVJZW9TNThZYXJGd2E2b0x2bW5rSWU5LUlhRnZSMUNETVMyaHJhQQ?oc=5</link>
-      <guid isPermaLink="false">3b0bc63d20d42cfe</guid>
-      <pubDate>Sun, 13 Dec 2026 21:05:00 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Don’t let dreams of Browns QB Shedeur Sanders’ future distract from the special season in front of you — Jimmy Watkins &amp;nbsp;&amp;nbsp; Cleveland.com</description>
-    </item>
-    <item>
-      <title>Todd Monken Reveals How Far Shedeur Sanders Has Come Since Losing Browns&apos; Starting Job - Yahoo Sports [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXhfZHBhb3B3Q21GeHZzVThfS2l5dHVyOVVXU0ltZ3Q5NWFaOEVmM0lsb0xtTkVpRnpPOXNXa05JdTUtVFhKX1UwNVIyUzk2OWV1d09HYzlld1JlcWRqb21SR29najlxTGkxbDdTdmRVd3llNUJiZEZNdEd3dTUwclBrRktsODZkaW05MQ?oc=5</link>
-      <guid isPermaLink="false">6687116ea900902c</guid>
-      <pubDate>Mon, 14 Dec 2026 00:20:00 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Todd Monken Reveals How Far Shedeur Sanders Has Come Since Losing Browns&apos; Starting Job &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>5 instant reactions as Shedeur Sanders, Browns crush Kevin Stefanski&apos;s Falcons - Dawg Pound Daily [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1FXX1l5WjBHdWpGdXhkODF4WmNEOWkwTVJ0c2otUzJNSHJYSXl2RmFUVTNONC0zVk43T0M2M0x3d1N2RFdQd05UbldXNVhwVklDY3NkLTA2T1lFZ0JpVHN2cGJVSFNLZ1ZBckljN3pkeERmUEdZWHpCeTZ6dDZhQnJQYjJCQWhWRzVkeFFYb3IzS2tfOWYwajc0cGVSeFdmSlhDOHFuN2xpT1NBWnRXOXNjcjJkXzlY?oc=5</link>
-      <guid isPermaLink="false">1afd22fa04bd1a31</guid>
-      <pubDate>Sun, 13 Dec 2026 21:12:17 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>5 instant reactions as Shedeur Sanders, Browns crush Kevin Stefanski&apos;s Falcons &amp;nbsp;&amp;nbsp; Dawg Pound Daily</description>
-    </item>
-    <item>
-      <title>Shedeur Sanders, dad Deion embrace after QB’s sensational performance in huge Browns win - New York Post [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1FRaHNvUndUakI5NEpzZ082alpqMV9iNkJDeGxPOE5OcHp2UlJCSjd0NFI4NzFJaDQ4Mzl6Zmd5V29YNGZ0clVaTVJpVUpHZnl1akRCVEJfcGpldjViOHR1V0Y0NVFzNnFRY3RER3dzdW40TGp1VDhudkczWmRLZTBISDFQZzZuX1N6RlVzUG1IN3FZdlY0UQ?oc=5</link>
-      <guid isPermaLink="false">04b15c362591a206</guid>
-      <pubDate>Sun, 13 Dec 2026 23:22:00 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Shedeur Sanders, dad Deion embrace after QB’s sensational performance in huge Browns win &amp;nbsp;&amp;nbsp; New York Post</description>
-    </item>
-    <item>
-      <title>Browns&apos; Shedeur Sanders makes history, 49ers&apos; Brock Purdy MVP case grows &amp; NFC North race tightens - FOX Sports [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zLU9scFhBM1FyTnJpXzg2ejQ0ZGo0NDlWRmFVbTNITV8ybkNyY0l1TkZhUV9ZZVF5ay14RHVtdV9mYnZsREhReU9OaFNsYS1mMHo0ZndjdFNYbWhDNXJJRXBn?oc=5</link>
-      <guid isPermaLink="false">90e8eb74fa33b8ad</guid>
-      <pubDate>Mon, 14 Dec 2026 02:17:23 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Browns&apos; Shedeur Sanders makes history, 49ers&apos; Brock Purdy MVP case grows &amp; NFC North race tightens &amp;nbsp;&amp;nbsp; FOX Sports</description>
-    </item>
-    <item>
-      <title>Todd Monken praises Shedeur Sanders&apos; growth since being named starter - USA Today [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQazVRcmNsU2Y2V1ZlSWtaSWVZWVU1ZS1DeG94VjRjQnJlMDBlUWliUGJmbnllckpDMTJ2a3Q1eER1MkRsTk1MdEFQX0xCTUx2d2lMSjcxaDVrcTZtSlA3UTBLTUxwN1drWGxZTzFVWVdpOVctREw3VDJaZGtBd3F4eUhvdjlybHN3bU9DdmQtTnRGT1JGMW1xM0dtbzFOclFVdDJSNTc1UjFrd3JkNzRqaUpXYThFNkFDVmM0Wm1R?oc=5</link>
-      <guid isPermaLink="false">f9ae6a1d82d1a134</guid>
-      <pubDate>Sun, 13 Dec 2026 22:19:13 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Todd Monken praises Shedeur Sanders&apos; growth since being named starter &amp;nbsp;&amp;nbsp; USA Today</description>
-    </item>
-    <item>
-      <title>Fantasy Football Week 15 Waiver Wire: Anthony Richardson, Isiah Pacheco, Shedeur Sanders - Roto Street Journal [Shedeur Sanders]</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxPNUxNOWZmQm9SWUI3N1ZISnZEdExjYTFwbldCUUk2M2hyckttSjFvbXdmUXM2Xzc2aVg4Ml8xdjFWQlpKUFFIQVg2aGlORjRWRWZKdzBkZTlOYWJKSmFmTTYtWU56VWx5SVRQX2lCcXcwTFl2Yk1iNW9Va1VUaE5yN1luWUZRWVl6TG5tRU9ha0Y5dkx6eXdNYXNPd0QzS3RhNmFwSGxlT1ZCNy02bUtvcWo4eC1UaWVqZXQ1bWJNZGJZRjJuSUFMY214QQ?oc=5</link>
-      <guid isPermaLink="false">fa5a7450be781aaa</guid>
-      <pubDate>Mon, 14 Dec 2026 01:53:02 GMT</pubDate>
-      <source>Google News: Herbert, Sanders, Lawrence, Cook, Williams</source>
-      <description>Fantasy Football Week 15 Waiver Wire: Anthony Richardson, Isiah Pacheco, Shedeur Sanders &amp;nbsp;&amp;nbsp; Roto Street Journal</description>
-    </item>
-    <item>
-      <title>Green Bay Packers running back Josh Jacobs darts into the end zone on 3-yard rushing score - NFL.com [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzhFTzJnZXIyQjBfTy1UdjU5QUdUbXJ5NFVTWUFtc0xQYmsyLVdKLVhUZzNjTjFVX2dCcjNOZUVkdFdsZHl1QlFUWlMwcmxEMS1RaUc5Z2VnQkp6UXp6R0RkVElEQ3lLUXIzaEMwN1RxWkFBR1VpcTZtQW1TQVp3TEwxTU42ay1NdHJCVVU3RQ?oc=5</link>
-      <guid isPermaLink="false">93927402eff9ddd5</guid>
-      <pubDate>Mon, 14 Dec 2026 02:20:47 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Green Bay Packers running back Josh Jacobs darts into the end zone on 3-yard rushing score &amp;nbsp;&amp;nbsp; NFL.com</description>
-    </item>
-    <item>
-      <title>LB Demario Davis, DL T&apos;Vondre Sweat, WR Adonai Mitchell &amp; RB Breece Hall Postgame Interviews | Jets-Broncos Week 14 - New York Jets [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxPckd4OEd0ZWRPcHMtWEJSMzBPcUFiMXdRVHdxV01vYlRQMDZrT1FQYkFzUFVuXzVud3NXdS15NVI4aXp6djNZc0JjTlFnY3FlUDZ3clJvSHpDcHlnVU84emo0QVRaejBwTUlaX3ViV1huZUd2R2Q3WWlVTzVla1NkQTRic3loVkdQLThKckVPTkcydHZ2emMxX0ZERXp1aWZSUkFONWszTDU3N1JZQzl6ekx3QTRJeTg1SkliY3BSTWg5SEJrSExJN2g4OEpnU1E1MFMxM0p6M3Q1VXBYQ2h0SDBsTE1tSm8?oc=5</link>
-      <guid isPermaLink="false">e81a4ab2f4753ee7</guid>
-      <pubDate>Sun, 13 Dec 2026 22:53:23 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>LB Demario Davis, DL T&apos;Vondre Sweat, WR Adonai Mitchell &amp; RB Breece Hall Postgame Interviews | Jets-Broncos Week 14 &amp;nbsp;&amp;nbsp; New York Jets</description>
-    </item>
-    <item>
-      <title>Adonai Mitchell makes only catch count in Week 14 - Yahoo Sports [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0lhNGpZYjNNZHRHX2lsTW5xY0V0Q1RFM3pLY09YMlAtRlF0STVyZ09jdFJEZUx4aGZQQXNGMS1tRmpoLTdxNnBIX0ZFaWlLMUVCRnp2WGxQdEk4RVNwV1dMNV8xbjlSLU42RkdkM2xjcWU0alR6SEM5TVRWNUVMWmljbUIwVGt0VXpxdHB3?oc=5</link>
-      <guid isPermaLink="false">37541e30be68ea39</guid>
-      <pubDate>Mon, 14 Dec 2026 01:07:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Adonai Mitchell makes only catch count in Week 14 &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Packers&apos; Josh Jacobs available for Sunday&apos;s game against Bills as he deals with finger injury - WISN [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxNdndIYXcxLVlyUlFaWmJjTkEwWmtnVjRCaE1zWXJ6VGZhcGtrTFJSdFdtWDUzZ00xU2N2U3lMRF91NlBDZXI2QjVMOEI0cG5Hb296MEdYWWs5NmVHYjBqOThvYXdnRFdBMTZsSzhFNHlaaTdqdFpkVlFiMWhGbFdRTDFn?oc=5</link>
-      <guid isPermaLink="false">00c030e0777a2996</guid>
-      <pubDate>Mon, 14 Dec 2026 00:50:49 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Packers&apos; Josh Jacobs available for Sunday&apos;s game against Bills as he deals with finger injury &amp;nbsp;&amp;nbsp; WISN</description>
-    </item>
-    <item>
-      <title>Josh Jacobs Active Sunday, as expected - Fantasy Footballers Podcast [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOYkU5TG5IS2RGTmV6dVVWN1ZTblNpRy0wMV9nQ241dHVsSlRvTTVfYmJ5MktWWkt1emRkQjBnTFhCUXNVYk9nYWxmSm5sN1JBVmJXR0NibDJ4a1NMeHdTeFFHS3owbVQ4YUVyZlVzQm1PUEJ5Y3BrcVR3MmRhWU5XTnRZS3gzWERSRFZWclFPMHVqZw?oc=5</link>
-      <guid isPermaLink="false">adcddb8f466f3354</guid>
-      <pubDate>Mon, 14 Dec 2026 00:01:36 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs Active Sunday, as expected &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Josh Jacobs officially active for SNF vs. Bills - NBC Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnhSZmlxZVRGSk1sSFd2aGFIcmdMTHlXTzJVdVNXS25IdUZWVjNEV2FwYjlKMmdlM1BpSmE1T2t1dUV1Y1F3ZElPb1hHRDJXMnk2aWJKQ0xPUGY3QUxNeUM0NkVjRUJPNU5aaGR6TjlHczczZ0RXNjFEamhsZUlSTG1SRXlkTTJTY0F4RVRkYWQyUzRBRnBiM1hnQm1uR0J6cnI0ZVQxYlVpaURMVjdqUUZn?oc=5</link>
-      <guid isPermaLink="false">94686f66d549fb74</guid>
-      <pubDate>Mon, 14 Dec 2026 01:54:46 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs officially active for SNF vs. Bills &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Rams&apos; Kyren Williams explains will always preach wearing Q-Collar to teammates: &apos;You have to protect yourself&apos; - Fox News [Kyren Williams]</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkx2ZkdITTdMcDVOX2NxNDZYUG9rRy1saDZXZ01QUTdVV3AwcFg1S3hlMWhodmtqQU9LUlVGQnYtaElNOFFDRDdtSW5rQkNvN2VobHMtc2J5elFITzVpdnVpMXVqMWl5a2R3U2lORV9MSDZwd2RIU1Nwc3pXY1hQaWZtcUtJMjZUQXdVVF84VEJLNVFBeHM1S0dxMmlwZFdsY2tRNGV4MjVHeFI2ZmJIWGhxZjhJVXVnTUljaUlJX202QkxyQVNKX3N3?oc=5</link>
-      <guid isPermaLink="false">53b5febc8ff524fb</guid>
-      <pubDate>Mon, 14 Dec 2026 03:23:21 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Rams&apos; Kyren Williams explains will always preach wearing Q-Collar to teammates: &apos;You have to protect yourself&apos; &amp;nbsp;&amp;nbsp; Fox News</description>
-    </item>
-    <item>
-      <title>Is Josh Jacobs playing today? - USA Today [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkdnRnFkdm9NTk9hcEJyT25HWGlVbEJCbF9BeFN4c1hPWjNyTFA5aENKZ3d0YlJOX2JSR29pSWtKcDZWYThVajBwT2luamNWSDRNSzhHRlpTYVRXNlJsb2Rlc0k2SFN4eU5URWJPQVptbVgyaW41UUJJd2ZwM3pPZXNYSWxKLUhiZzh1NDJYU0VmSy1OMFlqX19pVmVReXFHYlE?oc=5</link>
-      <guid isPermaLink="false">e331c633755133ab</guid>
-      <pubDate>Sun, 13 Dec 2026 17:14:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Is Josh Jacobs playing today? &amp;nbsp;&amp;nbsp; USA Today</description>
-    </item>
-    <item>
-      <title>Josh Jacobs to play in second straight game as Packers host Bills; Aaron Banks inactive - Sun Herald [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRbTR3Vk84RWNjZVVkd05VQlo3MlJreEVqRFg5SGRxZ0hLdG0zaGlIR0xuYXZWdFZYNURIeFpHMTE4bTc5TklzdFFwNm93VmN3SVhYSl9oUHUzMkcyMXNXVWJoRmM?oc=5</link>
-      <guid isPermaLink="false">e7276805ef4f4e20</guid>
-      <pubDate>Mon, 14 Dec 2026 00:08:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs to play in second straight game as Packers host Bills; Aaron Banks inactive &amp;nbsp;&amp;nbsp; Sun Herald</description>
-    </item>
-    <item>
-      <title>WR Adonai Mitchell Postgame Media Availability (12/13) | Week 14 - New York Jets [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQR21lNnB4clR4XzF0d1dYMXpFMTF6LTJ3dzA2SUk3LTNXbV9MY0k0RDBCNlV1aTFTZ1l5LWJrMTBuRm9wUThsdUd5M3lieXgyMmozWE02OUpsRFJyVm42cjNaeHdxNDF2MUtHUUowaVZ2MU02eXVuOG13dDJJR2Utck0xQ3QwZVlOU29LTWRjeVlvWEdQUmo3Y3M3d2NwdThQXzVJ?oc=5</link>
-      <guid isPermaLink="false">bba7706c6867daaa</guid>
-      <pubDate>Sun, 13 Dec 2026 22:21:46 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>WR Adonai Mitchell Postgame Media Availability (12/13) | Week 14 &amp;nbsp;&amp;nbsp; New York Jets</description>
-    </item>
-    <item>
-      <title>Is Josh Jacobs Playing Tonight? Green Bay Packers’ Star RB’s Status Revealed for SNF Matchup with Bills - Yahoo Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWZNZ0pTQzdLODZkQmtWVjRiSVFuUk1sX3o2TjB1WGVGZW9iYXhmRHgtazMyWHZnU0xTSGZyem4zbTVpSVd5Q1FMUDcxT1VlbzRQR3d3TXFJZ2dMcWRlakl1aWx2dEVjRGczOVRyRk9mYmlkTzRvMmJodnFFYUUxdnlqVThQZEV6NTZoa2RhUQ?oc=5</link>
-      <guid isPermaLink="false">1898c6d14d6eeae1</guid>
-      <pubDate>Mon, 14 Dec 2026 02:02:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Is Josh Jacobs Playing Tonight? Green Bay Packers’ Star RB’s Status Revealed for SNF Matchup with Bills &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Packers Josh Jacobs good to go, but Bills will miss sack king Greg Rousseau - Yahoo Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTElxV3NpTXdFUFptUUFSb1hjTkZ5cl9LYkY1VE1HNURHMTlLaDFGVDJNaGxhdmF3TEVUZnhfbllfNXhMWnJtWnoydEF3SVpPU0xfcjZTc3ZMNm5qV2M5T0FMeFRSQ0J2LUt5d2J2bzVuazZHbG1SU0JTd0pkWWpkY2FXNHhCUWVma1Mw?oc=5</link>
-      <guid isPermaLink="false">f2f1b625b41bcb1a</guid>
-      <pubDate>Sun, 13 Dec 2026 21:11:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Packers Josh Jacobs good to go, but Bills will miss sack king Greg Rousseau &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Adonai Mitchell Salvages day with one-yard touchdown catch - Fantasy Footballers Podcast [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXdvZkdFa1ZrOGtaUjNYbF8tRVRsQ21MZm5mdnVfd1J2eEtfN2E5SGxLVFczclZXNVdKeC16V280X2NTWnB0dHJRa3Y1ZmtRNnhPek1nSjNwWVhDaDJJaFVUN1FvUFNFNGlBTEY0X2VaMWxGc0drUXdsSEVEYW1ycXdQYmZ4UmhiWlR5RE9MUTlvM1U2Yk02V2d5RmtHN1dVaWZaT0NRaUV1ZW9jdEE?oc=5</link>
-      <guid isPermaLink="false">a9bd5ed9ee2b52d0</guid>
-      <pubDate>Mon, 14 Dec 2026 03:32:35 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Adonai Mitchell Salvages day with one-yard touchdown catch &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Can&apos;t-Miss Play: Geno Smith locates Adonai Mitchell for game-tying TD with 0:37 remaining - Yahoo Sports [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGhDNW9iWVNXUHBSOHF6S2NPYUZqWTR6SFFIUDYzNWNhQUg4ZzBURFVoNDZ5RFlxRG4yU0V2Tk5mVkVHM1F3Z0RMdk05SndFSktLQUx4UWwzNmhObFNHUnEyd0VMQW9POFQ3X3J2VmJ4UWhLOFE3ZXBOZ0dwamdrNEQza0YtQkU?oc=5</link>
-      <guid isPermaLink="false">93c7c302828a5888</guid>
-      <pubDate>Sun, 13 Dec 2026 21:29:38 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Can&apos;t-Miss Play: Geno Smith locates Adonai Mitchell for game-tying TD with 0:37 remaining &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Josh Jacobs Good to Go vs. Bills on Sunday Night Football Despite Finger and Ankle Injuries - Yahoo Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxONHRVNXN6ZW1idEJ6Y2FPT0ROcndYaG4tOEstUzNUYUxFMzlpRTBYZTg1Q1pDVHh4bDg4SVlvU3ExeGhPZXdMeW5vajROWjdWaUl2VVV5N3M3ZHYtNk5QaUVKYlM0ZEV6Y3o4N1U5VUdDaTVnN2l0NE9KZVhaMWdJSDluSVU?oc=5</link>
-      <guid isPermaLink="false">c3e6882ac6bc2d93</guid>
-      <pubDate>Sun, 13 Dec 2026 11:53:04 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs Good to Go vs. Bills on Sunday Night Football Despite Finger and Ankle Injuries &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Is Josh Jacobs playing vs. Bills? Final Week 14 injury update for SNF - Yahoo Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzE2Zlo3ZGZRT1VqS0VwVnhyb3o2dHNIazZXdEoycjlNRk9QQzFSUTdsY2czSllqSms3N3JheklUOWVFTGVtVjBDUGpYMDR0V2t2bV8zbWxyOVNfaEpaYk9zLTNKeVM5Uk56N3lpaTUtU2FPaWJ3cDVmLUZGYWYtQmJyTXp5Z2s0?oc=5</link>
-      <guid isPermaLink="false">d775e7873b0e2b8c</guid>
-      <pubDate>Sun, 13 Dec 2026 15:19:47 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Is Josh Jacobs playing vs. Bills? Final Week 14 injury update for SNF &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Josh Jacobs injury update: Latest news on Packers RB’s status in Week 14 game - The Big Lead [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQWktCX0VRRlZnOTVHc0Y5cndNeG10b3pLa2FZZWNXcTZoUmpMLU03YTlfX2JUelFrWnl4cWRTUTJuenBlVUpQeXVESjR5Ni0tODUwTUMxanFBYXB2QTJTN1UzcDRMaUVMQ2dpaWVFZjZQRTE0bFVsdGRMX0VJWk56enNIQTFXejRqX3lfMDFHaw?oc=5</link>
-      <guid isPermaLink="false">caf05f228eea9e74</guid>
-      <pubDate>Mon, 14 Dec 2026 04:13:42 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs injury update: Latest news on Packers RB’s status in Week 14 game &amp;nbsp;&amp;nbsp; The Big Lead</description>
-    </item>
-    <item>
-      <title>Week 14 Fantasy Football Start ‘Em, Sit ‘Em: Pat Bryant vs. Adonai Mitchell - Sports Illustrated [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVteWxhSnk4YlhpLXhIbWdQa1NiaVlqN0pVNU90cUh2d1M5VXJSd0xrRzNkcE03TW0wY2pjUnVtSDNKZF9ocHJfM1JMS3BrZGpyVWdWSmlabnYybFJjUDJSWlhzWVc3VmFnbW5QZ1l2SXZMdkJqOXlnNDdmYjlIVGRuWkR6cE9Dd2NJcHJ2UXRhMnpvQkZQbE42b0ViMDhpdGFFS2NtbU1xRWgtVGhLbDNDakdUM1lfREE?oc=5</link>
-      <guid isPermaLink="false">bdb6365e01fe8dea</guid>
-      <pubDate>Sun, 13 Dec 2026 14:04:48 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Week 14 Fantasy Football Start ‘Em, Sit ‘Em: Pat Bryant vs. Adonai Mitchell &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
-    </item>
-    <item>
-      <title>Final Injury Report for Bills-Packers: Will Josh Jacobs Play? - Yahoo Sports [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHVOVmN0YzA0eU00bHZySDJQbk9DekhIOVJTTmhpaWlDNHVWMEFDMU1kbUtlNUlYc0M2cmJ0TXh1S19RLUxoa1JLMGxCOHBIN3JhcGpUWWNhX1pwMTZ3MG5aQzdkQmR1M1NERUdVYWM2a1lGaFZoenBkZ0JzaWtQcmdHTHBIcjlkTG9pRkxVUQ?oc=5</link>
-      <guid isPermaLink="false">d5e93998353dd526</guid>
-      <pubDate>Sun, 13 Dec 2026 21:00:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Final Injury Report for Bills-Packers: Will Josh Jacobs Play? &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Josh Jacobs’ ex-girlfriend Ashaley sparks fresh dating rumors with Lions game appearance - New York Post [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOcENsTjNZYzE2LWF5RXdURkk2b2VnTm1oUU1YT2Z3c0JkNlBZVDdyUndQaTlnM1JyeUQyUlBwbzdDRzZMM1U5NXJrM1g4MjQxVHd0VVVuQ1pIR0JlaGVQbnFaSFpoM0FOWlRUdl92SHlLa1hKby1taXVZUENyTlVEcEFXcVlvV1ozOXc2Mm1TV054bU0xN2NDSDFUQ2s5dGRpZ0tLMzlB?oc=5</link>
-      <guid isPermaLink="false">d97ff661f2f7a027</guid>
-      <pubDate>Mon, 14 Dec 2026 02:30:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs’ ex-girlfriend Ashaley sparks fresh dating rumors with Lions game appearance &amp;nbsp;&amp;nbsp; New York Post</description>
-    </item>
-    <item>
-      <title>Josh Jacobs Active for Sunday Night Football Against Bills - NFL News | Fantasy Football - RotoBaller [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlY3XzZzcUtaSEQwczdYOXVuZTZCd2dPdGZZR2dyd1ZpcmVMYmxmQ0NJQlBSRzdwek1KcURkUTYwMlAyODl2cGxtSV9LVTFpVkJlaFllcVZBeXJzS2pIbFRkZS1FT3RXakNRamVHbS1pY0dTLWJPcmZfM0dWZllfMmN5cGdFTEtPTmhCMTdobEdXcVNOMnc?oc=5</link>
-      <guid isPermaLink="false">e27641a714a8d672</guid>
-      <pubDate>Mon, 14 Dec 2026 00:03:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs Active for Sunday Night Football Against Bills - NFL News | Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Josh Jacobs Cleared to Play Against Bills - Demokratis.co.id [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE5DYmI3N1VCQzlVTHRzeXJiUGNTMko4SnlBRkZfZlRmX1dNVHM4U2wwOUJzaXZmbWtHYVhXakk3MENuM2VkdUQ4MzFFbk16ZXdkNXhXYXZKVW9JaXNXeXM5VWphYnl3M2xRUmxoNGNB?oc=5</link>
-      <guid isPermaLink="false">c839df740dd9feb7</guid>
-      <pubDate>Mon, 14 Dec 2026 00:02:35 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs Cleared to Play Against Bills &amp;nbsp;&amp;nbsp; Demokratis.co.id</description>
-    </item>
-    <item>
-      <title>Josh Jacobs likely to play in Week 14 - AOL.com [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE5DOTIxWXFiRGJTaURqYkNkVzBxMzhYeDRRbzdLVi1DQllxT3NyendEcFFDMkxJUV9vZGpPYUM2SlJWOFgtcXdiT2dTZlRDdlM3QnBCV3EyNVNKWnNzMkRTc0M0Qm96TzIyS0lzbFUxLWN3RXZabm1xdGN6WWc?oc=5</link>
-      <guid isPermaLink="false">bf58edad2f6f5ef8</guid>
-      <pubDate>Sun, 13 Dec 2026 15:08:27 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs likely to play in Week 14 &amp;nbsp;&amp;nbsp; AOL.com</description>
-    </item>
-    <item>
-      <title>Packers | Josh Jacobs ‘good to go’ Sunday night against Bills - Fantasy Guru [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGR5TkxuWVJ2eE4zcFNENmU3bHBicWZLX1Noa2hZQWhHUEp3SFRteVlUTHFVZVlybFhqU1FzX25yQXY1YzlsNGtJUUpYdFFpV0E2clNDX2RPU1pIX0NEM1hMc3k0ZzNfRjEyNzFLbTMtSFRVRkJGYkJjcVl2Vmc4VE51NGphdFl0a0lxQWFn?oc=5</link>
-      <guid isPermaLink="false">6dabe06c81e39e8a</guid>
-      <pubDate>Sun, 13 Dec 2026 12:08:59 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Packers | Josh Jacobs ‘good to go’ Sunday night against Bills &amp;nbsp;&amp;nbsp; Fantasy Guru</description>
-    </item>
-    <item>
-      <title>Adonai Mitchell News: Salvages day with one-yard touchdown catch - RotoWire [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDVqQjFPUVJCNldSbUVYVXVoUEs1QlFERzNUU3ZIZGxPS1pNbVZtSEloeDdlVlF6amJJbl94S19kMDJucTUtZFlUOW5FR19DNUhRSE1lb21HWmQ4aFM5eklLc1VMQVNPd3ZsdVhJMmdIVVhQam1XNXJKamR3WVVlSFNrLWZUa29RV3gyak1YZ1hJNDJ1TkZCdDg0ZXhlTHJOeldQb1NGXzAtTFFoeWRVbUNtOEY?oc=5</link>
-      <guid isPermaLink="false">ec5cb79abb4e43a7</guid>
-      <pubDate>Mon, 14 Dec 2026 03:09:49 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Adonai Mitchell News: Salvages day with one-yard touchdown catch &amp;nbsp;&amp;nbsp; RotoWire</description>
-    </item>
-    <item>
-      <title>Packers Running Back Josh Jacobs Active for Sunday Night Matchup Against Bills - 재경일보 [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzcE5lWko3TzZndzhlRElDZ0QwbXJsXzlsSHNEVDAzWnRtU24yS3dCUzlyTzRZRlZpc2dxc0loYXA4R1ZkWl90LVlhZ2VoWVRsZFJ0aFVpVk5QaUI2ODI5R1Nn?oc=5</link>
-      <guid isPermaLink="false">abc7b96d06f93898</guid>
-      <pubDate>Mon, 14 Dec 2026 00:01:05 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Packers Running Back Josh Jacobs Active for Sunday Night Matchup Against Bills &amp;nbsp;&amp;nbsp; 재경일보</description>
-    </item>
-    <item>
-      <title>Geno Smith links up with Adonai Mitchell to puts Jets ahead late in the 4th quarter - ESPN [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJRElwUFEwTWJ1d1A2VlhVTXh5WU95d2FqWkRjNDhYNDNYczNYbTFCeU1GWnNTZGQ0bTB6WUdSZElvRE9Jd0MyNllVaFFKTFhMYmMwX2RfNVplZw?oc=5</link>
-      <guid isPermaLink="false">eedffcadc1ea0d31</guid>
-      <pubDate>Sun, 13 Dec 2026 21:37:56 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Geno Smith links up with Adonai Mitchell to puts Jets ahead late in the 4th quarter &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>Josh Jacobs Injury Update: Is Packers RB Playing on SNF vs. Bills in Week 14? - PrizePicks [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0IyRG9DQWFkTkRkQzZKZVU3SmhnMG9VNHZ4cTZUbnBvNldnR1ZUaXdCdHFGSHNuUlV0QWpEd3NoVWZCekpRQnNoMEcySncxVG10NWpGX1BReHBWZEhJTmhGLS1GOWVNQ1FsR1N1RTJkVVAwSUp0b3ExdHFRMi1VbmVVME1GODl2ZU1EZ3lFNTNsYll1a1c4T3cyMjFQOU90Q3JBRVhYa1dmYmVycVBqVUNB?oc=5</link>
-      <guid isPermaLink="false">ea8030f9b193e235</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:18 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Josh Jacobs Injury Update: Is Packers RB Playing on SNF vs. Bills in Week 14? &amp;nbsp;&amp;nbsp; PrizePicks</description>
-    </item>
-    <item>
-      <title>Kyren Williams Expected to Play Against 49ers as Rams RB Manages Turf Toe Injury - Yahoo [Kyren Williams]</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPbm1nM3o0djU3WFl1cE1ONW5tX2VjdXNOS2Z5amtmVDlwYnJ3aTJNT3JnT0JWVHNWM0VnX1JxcUd5TmRVUzVKZ09jX29yQTZQcUNsbW5pTmdPdktRRVFwNjZ1RFhNMThfWGJ3WFRqUGFJRkVkbGJacHg1bTRZTk94MFpxa3Bld2Z3R0FmQQ?oc=5</link>
-      <guid isPermaLink="false">43a3b875b8fb4aaa</guid>
-      <pubDate>Sun, 13 Dec 2026 20:28:35 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Kyren Williams Expected to Play Against 49ers as Rams RB Manages Turf Toe Injury &amp;nbsp;&amp;nbsp; Yahoo</description>
-    </item>
-    <item>
-      <title>Jets&apos; Adonai Mitchell: Salvages day with one-yard touchdown catch - CBS Sports [Adonai Mitchell]</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPcV9qZjZpRjdTMkt5R2tBUl9SaG5tRHh2LWxJdUtuYUtvZXB3SjVRNkFaVUNIM1MwU0U2d3Bla29WakZRU0tXamxtMkJTeHRXZ21fekhZWkhjT1ZtcWdxMUkyX1o2RHhkVm5BYUoyQkx1ZlFneENDZDJwdi00WWw5YnVMUjc2S1AwYklUUkhoRTl1SEFkakk2MjhpVDRCb1phNDNBZmJSRmJvQnFJaEdjeVBB?oc=5</link>
-      <guid isPermaLink="false">19ab4e2ef26a54de</guid>
-      <pubDate>Thu, 10 Dec 2026 17:26:00 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Jets&apos; Adonai Mitchell: Salvages day with one-yard touchdown catch &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Week 14 fantasy rankings: who is left to play, and are Josh Jacobs, Bhayshul Tuten and Rico Dowdle in? - Nacionale [Josh Jacobs]</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSkhYUnlaY0FLdmZpU3BmVXB4OUFUbWlyRmtfcUdlNGVoWXE0aDJvMXhZOV9oc3JxWUQxLUtKSUVHU1JzVTlpd2ZTei1IdW9LemhTWXItNmxHN2oxZlo3a05lbzhGVnhNdnMxb0pLRlRib2hpLWc0dllrc1RQaU1mUXJZZ19leGlwMlllTnNTaF9yN2g4RzFOdDU1NmtfcHBUeTNPUzJIVmlQY0V2R0thTzhuZHo2VTJDQnpBYWVDX2Q?oc=5</link>
-      <guid isPermaLink="false">33848ef42bff55b1</guid>
-      <pubDate>Sun, 13 Dec 2026 22:48:07 GMT</pubDate>
-      <source>Google News: Warren, Jacobs, Williams, Etienne, Mitchell</source>
-      <description>Week 14 fantasy rankings: who is left to play, and are Josh Jacobs, Bhayshul Tuten and Rico Dowdle in? &amp;nbsp;&amp;nbsp; Nacionale</description>
-    </item>
-    <item>
-      <title>Can&apos;t-Miss Play: Jaxon Smith-Njigba Exceeds 5,000 Career Receiving Yards On TD Catch - Seahawks.com [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGdRNHVQb2ZmNE1KZ043dWdzNE1nbW42elozbWtvR2o2NTZnSC1xV09PVjNyeWlSdjBtcExnbmZwV3g4di1vSzN0QTFNalBlWVpweHlvX2QwTmpaRm5GLUI3c2NxMGxZLUQySTUySzdxSkY1aUgxNzY4ekFybFU3UFdONThjTkxPM1JIRERwWDEwNlNTM0xKczFwdDM4U1FBSldhaWEzOUF5b2YwRWtiQVBQY0IxUlpENTZuNmNhcmtLQkhrUWZ5WVAzal9tQllGbkU4?oc=5</link>
-      <guid isPermaLink="false">68541661fa1f8195</guid>
-      <pubDate>Mon, 14 Dec 2026 00:04:24 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Can&apos;t-Miss Play: Jaxon Smith-Njigba Exceeds 5,000 Career Receiving Yards On TD Catch &amp;nbsp;&amp;nbsp; Seahawks.com</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba, Mike Macdonald react to JSN’s hat trick in Seahawks’ 38-10 rout of Giants - FOX Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mVk8za1AtckM0dFljalo2NFhjRWtjR0x6QlJNeDhxTEFRZER3bE9PeDhlQXdKaDVwQ3lhWGdwZG5VOEZYNE5hUHV6eFFzUnRpOFZScHU3QmhTWmxaVjlUVFN3?oc=5</link>
-      <guid isPermaLink="false">eacc42bcb39a7921</guid>
-      <pubDate>Mon, 14 Dec 2026 02:18:25 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba, Mike Macdonald react to JSN’s hat trick in Seahawks’ 38-10 rout of Giants &amp;nbsp;&amp;nbsp; FOX Sports</description>
-    </item>
-    <item>
-      <title>Seahawks crush Giants as Jaxon Smith-Njigba, Sam Darnold put on show - The Spokesman-Review [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxPcjU2SF81dzI5WlVaRXBnNmNQbFZwdUdLdi1lTVdhSVVJanpwaGdJaEY1dkpud0lDd013QU9WVVU0U18tY2pCYzFFTVVqNHFVVUdRWHYxWmRQeDJkUE1wMjdNV0dyVHQzVmZRQ2FJRzZvbUV0WmJoa1VUVWNnQkVGa254WWQwVG9nTXhFM3RnTFg1VThFa2V1Y2xYM3hUZw?oc=5</link>
-      <guid isPermaLink="false">3d5ac4ddc5951d2a</guid>
-      <pubDate>Mon, 14 Dec 2026 00:27:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Seahawks crush Giants as Jaxon Smith-Njigba, Sam Darnold put on show &amp;nbsp;&amp;nbsp; The Spokesman-Review</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba catches 3 of Sam Darnold&apos;s 5 TD passes as Seahawks rout Giants 38-10 - News4JAX [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjVKUEM4TTA2YTFYSU1pOUMtTGU4NF9IQWRYRG9DUC1XdTU4VnNXcXVmaDY3Wm1fTDBkN0V6aVZITGt1dGE2Ykd5Ujd3d1h2bUdYYjFwb2wtUDZwNlMyVFJaaEM4RlJRZWEwTzRPeDM1SnVGOWpZNXNkWFROc1BNd2hMdUhSc3hzdUdvSEhjbUJRWFVEU05TVmxqVU93ai1TTWdmUXhteHBPUk1IVHk1T3YyUDItRHJhVHo1Nm5GVzZIWDNfYVhiUFRB?oc=5</link>
-      <guid isPermaLink="false">f8233b971c35bbb7</guid>
-      <pubDate>Mon, 14 Dec 2026 00:58:53 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba catches 3 of Sam Darnold&apos;s 5 TD passes as Seahawks rout Giants 38-10 &amp;nbsp;&amp;nbsp; News4JAX</description>
-    </item>
-    <item>
-      <title>Seahawks&apos; Jaxon Smith-Njigba: Most-productive outing of season - CBS Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEp4aUZuNUdLNDFOdFc4S1Yyd0pSNl80cWw5VUxVV1NSc3g2b3hSdDFoSDUzenRfM3p6WHNVODRxdjdDSTE4OEgyc3dJY2tFVXRxdWtFanZDUVpZalgzaFZ6TDljZ3N6T2trTG1KMXlrSWwyMlRoMm53MEpHWGlSZTFHMTVSTmtpcTRCNkk2WnI4Vl9yZmdHbzR5M2NHbERJS20wdmlhTmZrLTRqdkE?oc=5</link>
-      <guid isPermaLink="false">7718a2954d559c68</guid>
-      <pubDate>Mon, 14 Dec 2026 00:45:12 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Seahawks&apos; Jaxon Smith-Njigba: Most-productive outing of season &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba Most-productive outing of season - Fantasy Footballers Podcast [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmJ2MkF3MWRTWE14NmozUnBRaV9QZE8wZl94bDRJRnRrSkR2WTk4aC1vU0J6b2xDeFhid3czNWpGUFcwVzFBcUJfaWhFWndnblRNNFZsX1ZIaklXWThFRHBSdzNZRnlRelZHb0VTREQ5Y1lwUnpBMFFYbXNYMmxpTnY2YWRXeFJGOWZ6TjN2MkNpRnQ4WmRXaGt2aEdmei12SzBVcg?oc=5</link>
-      <guid isPermaLink="false">fa24083de0ae9d31</guid>
-      <pubDate>Mon, 14 Dec 2026 01:02:14 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba Most-productive outing of season &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Monster game for Jaxon Smith-Njigba in Week 14 - Yahoo Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNaXZWZ1c0MUtFOGNGWTVTT3dUNjRpczF1bzh5eS1jZFo3V2N5aVJIZDlOeEtsZGhOSkJBeENzTTJabEphYVhvdmtXREEyakhQTnVXRHMzR2tHczZkaDE2N01XdDhxWUhQUWMwTzY3bjNuYmxtMlU5UDJxemUyRFhYeEV2WmF6cXNLTzR4Ug?oc=5</link>
-      <guid isPermaLink="false">ab2049ad48ffa6b8</guid>
-      <pubDate>Mon, 14 Dec 2026 03:52:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Monster game for Jaxon Smith-Njigba in Week 14 &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>&apos;MVP&apos; Chants Echo Inside Lumen Field As Jaxon Smith-Njigba Delivers Another Monster Performance - Seahawks.com [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlKTGlkRFJGajVYNWQ2NFIwWnZKemI2QVJMeVFhalFlTW5jREZpOS1jSmNvRThzcDltU242ZlpPd3cyZ2Qtb19sX19WZm9tX0NQbExMNTUwUHR1bWxHYmFOWFIzc0hsQ3owRThCbkxCNFU1UVJ6QjJSbmxOUnNXVjE5R3ZzeE1qekVpVzBpaGpQWlJua3d1Z3VKQzNyVkdYR09mMWtHdEZxdjNpTWFVV2piYkpOYkpqQWZBZHYwY2Y?oc=5</link>
-      <guid isPermaLink="false">10d32a765e7d8847</guid>
-      <pubDate>Mon, 14 Dec 2026 04:18:17 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>&apos;MVP&apos; Chants Echo Inside Lumen Field As Jaxon Smith-Njigba Delivers Another Monster Performance &amp;nbsp;&amp;nbsp; Seahawks.com</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba takes his 3rd TD 89 yards to the house - ESPN [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOd21BTmtGTnptak5oYlJ1dU95SUtqM1JDYjBoWllUTEtHUTh4eW8wUWJRSGJ6OGgtSTNKcS1KZ2hTWjBFa25DN2ltQVV4dThtcXVjTWMySV9qMDNjMnNpc0hzSEhBTjFvUEtOQjBJbTlJcXdyeEgxNmF4MWxQUUZUSm5LS0FGUFJLQzE3U1JmRk5IcFFhUXJZ?oc=5</link>
-      <guid isPermaLink="false">8380df2a671b685f</guid>
-      <pubDate>Mon, 14 Dec 2026 00:15:16 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba takes his 3rd TD 89 yards to the house &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>Seahawks impressions after Jaxon Smith-Njigba dominates Giants | Takeaways - The Spokesman-Review [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxQU3VrZmppUTdkT0lfLTFfRmNXcDlNS1VGWEJHUWkxaXRydzhxdkR2dEg5TmQtekFINDdyTlVkcUhwMndGM1JzaHgzZnZ3UmQxbkNZYTcxel9oempLbWVLQW1hNTN0NElfYWd6UXh4Rkc2X0k4RVp3bFFrdmxsRmNJQ1liZDJFdFZOOTVhWDJfMDFuWFBLOVB2ekx3ZlBkUQ?oc=5</link>
-      <guid isPermaLink="false">f08731176fe1b7e4</guid>
-      <pubDate>Mon, 14 Dec 2026 00:39:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Seahawks impressions after Jaxon Smith-Njigba dominates Giants | Takeaways &amp;nbsp;&amp;nbsp; The Spokesman-Review</description>
-    </item>
-    <item>
-      <title>Sam Darnold links with Jaxon Smith-Njigba for his third TD of the game, extending Seahawks lead over Giants | NFL Highlights - FOX Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLLXlHcEstVXM5NGxERzBZTkV3WkY0QUNhQ0pUWjFwQWwtRWNSU1c3bVF2cnNBOHJXRjg3eTRScDNlY0hwMG5xU3NHMUlJdjJ4bTkyR3R2eE1HRjY1UmdCVm5B?oc=5</link>
-      <guid isPermaLink="false">8f3bc99a932fcf88</guid>
-      <pubDate>Mon, 14 Dec 2026 00:09:36 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Sam Darnold links with Jaxon Smith-Njigba for his third TD of the game, extending Seahawks lead over Giants | NFL Highlights &amp;nbsp;&amp;nbsp; FOX Sports</description>
-    </item>
-    <item>
-      <title>Can&apos;t-Miss Play: 89-YARD TD! JSN Burns Pass Defense On Sam Darnold&apos;s Fifth TD Of The Day - Seahawks.com [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWlvWTF2LXpVNk1XUlJWRmsyMGlDY2JSRVc2bUhCWVpnWUw5S04yRXFrYlQyLUFrSEJqLUJ4WldYcWJWSnlMUTZWdjhBUXFVanBSeWZRUzVrWG1qc2lTcldfRDhYZWNXelhKbmY3YmEwWEVNeUlDQWQxcVVWSlQ1cGFDREl4Q2ZJaHQ3eHhWcWN0QzJRcWY4b05Hay1wNnRUdU5yUmxCajJ4Q1RMcmgyX3UzQlAtdmZ2UkozSklYakRjUjBZUVdqVmVpZGxoSjlOZEpaakxvbw?oc=5</link>
-      <guid isPermaLink="false">ee26f7dce819c72b</guid>
-      <pubDate>Mon, 14 Dec 2026 00:27:34 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Can&apos;t-Miss Play: 89-YARD TD! JSN Burns Pass Defense On Sam Darnold&apos;s Fifth TD Of The Day &amp;nbsp;&amp;nbsp; Seahawks.com</description>
-    </item>
-    <item>
-      <title>Every catch from Jaxon Smith-Njigba&apos;s 3-TD, 171-yard game vs. Giants | Week 14 - NFL.com [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTV0eGdEYWhtZGR5TlFha2IyYlhYZ2hXckpEOGlWTTFXZzdfVThSYVFsZ3lpaGl4MnZNOGh2RFJSYjVVYnAxZ1NvaGZLRHBXaHF1RGlWUHljQW5ibm0wYnlPOFNETlNZbnNPWHMxX29uTHYzQm1Ob0tHVWZETExwSDVXSDAwQ0M3ZXRNdXhIWWtBMC1YMkllOXVtTVIwYmxTVzU4?oc=5</link>
-      <guid isPermaLink="false">cf0551ea934e9542</guid>
-      <pubDate>Mon, 14 Dec 2026 01:13:35 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Every catch from Jaxon Smith-Njigba&apos;s 3-TD, 171-yard game vs. Giants | Week 14 &amp;nbsp;&amp;nbsp; NFL.com</description>
-    </item>
-    <item>
-      <title>Jaylen Waddle Catches all four Week 14 targets - Fantasy Footballers Podcast [Jaylen Waddle]</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNS2RpZVhicWdkcjFpWHpaaFR6R2VhcmppaFB2dERhd2RPTTFhRkNCd1d3R1JrNXdid09mcnZ6Q3FnaDJaQlAwSHYtZWhRNUxDQkI1R3ZCNVBjRG1DdkRkYl9RSDd3Y1FVREU5T21RSVp4eUpaMHBleUFZOEFiS0c3X1NGM0Q5V0JESUw0V1dpMGNEa3dPSGUxYnk1djRVQQ?oc=5</link>
-      <guid isPermaLink="false">fb79b8b6201e692f</guid>
-      <pubDate>Sun, 13 Dec 2026 23:21:21 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaylen Waddle Catches all four Week 14 targets &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Sam Darnold connects with Jaxon Smith-Njigba for 11-yard TD, extending Seahawks&apos; lead over Giants | NFL Highlights - FOX Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE43SFdVbkdMdVN0WnFhbkN0bS1UaWhYZlZpeUt1MzVXRXMxU1pKbXpkcENaeUJMbXpFZmduVlhnQmhBM2V3RFVKc2NqVEdRQndMaGl1dHdMYXpEdHB0Um1pNnI3Qm1UNTZvMzVUaTBB?oc=5</link>
-      <guid isPermaLink="false">8af3b8e1a69c092a</guid>
-      <pubDate>Sun, 13 Dec 2026 23:23:01 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Sam Darnold connects with Jaxon Smith-Njigba for 11-yard TD, extending Seahawks&apos; lead over Giants | NFL Highlights &amp;nbsp;&amp;nbsp; FOX Sports</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants - Fox News [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEJoZHBrVVZQY2JkaXVBRFNRNG1QdVNPY2dUa3lCWkh3SUwtbVByUjg1Z29fb1gwV25XZzRhNzU3YWt4TE9mbkUyVVdYa1RiblFMWl9ZWW84ek9tdjNFazBENVlybU9OY1FDQ3ZVSGhZMWZsNUNVVGU4U2dGakc0UHpLNlAtSGZlSWVXT3dxaHFmWUM3bWZxeC1TbXlmcnBJbGtuWk1RU0VIMTZjRHFpVWpTck1WN254UTVhcGlYeDNqRFlWd2UzSQ?oc=5</link>
-      <guid isPermaLink="false">65a279be53b79371</guid>
-      <pubDate>Mon, 14 Dec 2026 01:32:56 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants &amp;nbsp;&amp;nbsp; Fox News</description>
-    </item>
-    <item>
-      <title>Seahawks’ Sam Darnold, Jaxon Smith-Njigba tie career highs on same bonkers play vs. Giants - Yahoo Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmRWQzY4X1A2N0JUQmZxMURUZ3BoR0J6M3ZsRjQzOGREWU41WEt0THctTzAtOENzb21LYmhLd0RvRjVMVmZ0bkd0bUJPVnFSOUxxVXNWZld5d19ZSVJCUU1lLTY2YldJaC1kaHBaSzloekhOSXlZaVY4RklBbHMzOXZ5Rzk4aW8wZWxDZWhR?oc=5</link>
-      <guid isPermaLink="false">c7f6601f481ecd4d</guid>
-      <pubDate>Mon, 14 Dec 2026 01:46:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Seahawks’ Sam Darnold, Jaxon Smith-Njigba tie career highs on same bonkers play vs. Giants &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Heroes, zeros from Giants’ loss to Seahawks: Sam Darnold and Jaxon Smith-Njigba were unstoppable - New York Post [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxObDRsOU5iLTMxOUJHSU5HbV9WeFhXRXlFb091OGZSUmxaSTg3b1hUbzJPSE1PTHpYWjRHdnR4WWFhYWdTUDk3cEZFRzVka2RpbE5uOHBqRVF1YVZvQUpySlpuU0lqc3ZOX0c5S09jWVFscnpwS2VXeGJxX1NDLXI3M21pZFdOUENNYnV2WjdGcm9ZU0RGSmJzVWt3Y1NpV2NFVzlEclpUajZyWjh4bmlIM3ZBQUw?oc=5</link>
-      <guid isPermaLink="false">cdb1361e0a583a48</guid>
-      <pubDate>Mon, 14 Dec 2026 01:45:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Heroes, zeros from Giants’ loss to Seahawks: Sam Darnold and Jaxon Smith-Njigba were unstoppable &amp;nbsp;&amp;nbsp; New York Post</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba tied a key Seahawks franchise record vs Giants - Central Oregon Daily [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMihAJBVV95cUxORm9QcmdCekRqQk4xM0lBOFR4cG04bFpHQnpNZEZHWTRvdXBQVTZDYkVldHJwbGhWcjFSdzd4T216aEg2N08yVGJWZUlHdEFfN05VRWpfNnNMOVZCcWh0YXpRWmFtQXVjMGFNbWltVHYtSkxEcWNSR1ZURHVjNEpnejdreExxZlp5UzdJYzdQVXdBYTd0VjZDTWlYS2VJSzJJcDhYcEwzMnBXV2RvTl9CaGlVUlIwSllLOXNEVlhDUzl4X1JNM1h2Nl9MM2xLWTNpQXZYenkzRXdfVnhiUnhydnB2ZWN3MWQ3RXllVktaU0VZUXZlTXBLTVRFajcyQm1RWkQ3NA?oc=5</link>
-      <guid isPermaLink="false">46675fd49fc70344</guid>
-      <pubDate>Mon, 14 Dec 2026 02:06:54 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba tied a key Seahawks franchise record vs Giants &amp;nbsp;&amp;nbsp; Central Oregon Daily</description>
-    </item>
-    <item>
-      <title>Broncos&apos; Jaylen Waddle: Catches all four Week 14 targets - CBS Sports [Jaylen Waddle]</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFktal9hVE5VSkxYcHJCSEowTXM2UGxDYzM2aWQzLUpYcm4yOXlHMTJ4VVRJS0V1SFdCMmN3QV85X0diYklQbFA2UTJKblM0dTNyNGFHS0Q0cVdGUEFTNTdWYWgwdVluLVI2M0Uta0lTOXhXamdlU0VyMWV3Z1FLQjRid09qTGtkV2gwRWw4YmJkYmhaRm91Z2E0WDRmZG4zS1BOSTFn?oc=5</link>
-      <guid isPermaLink="false">a289fbce7acc5627</guid>
-      <pubDate>Sun, 13 Dec 2026 23:10:20 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Broncos&apos; Jaylen Waddle: Catches all four Week 14 targets &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Can&apos;t-Miss Play: 89-YARD TD! Smith-Njigba burns Giants on Darnold&apos;s fifth scoring strike of the day - NFL.com [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzJRMklLME41SUtvNk5HNi1uMXVIa1lhVEhPSVBHNHhBZGkyaHlYZHBWZ3VaOWEwZk5QZDAzWjN1S3NQdW00VWROSXJMWDRXQkpuUUkzMl9sMmlOTDk0YldLLUhvSVpiaFFMWmRONkFmXzdHWEoxSnFXSWNqdk9zSGNERDZ0aWlMMjlBcWUzZjVMLXAyTkZyZlhsTnFURkdGdFU3MnU4djFxdkZHUmY2ZEphVG9SZXVWS2w2MjhtWkRrZw?oc=5</link>
-      <guid isPermaLink="false">8632f81081fdb530</guid>
-      <pubDate>Mon, 14 Dec 2026 00:15:47 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Can&apos;t-Miss Play: 89-YARD TD! Smith-Njigba burns Giants on Darnold&apos;s fifth scoring strike of the day &amp;nbsp;&amp;nbsp; NFL.com</description>
-    </item>
-    <item>
-      <title>Jaylen Waddle has solid outing in Week 14 - Yahoo [Jaylen Waddle]</title>
-      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ216SUdDMlJkVzlnaDFVajRxdHpVeFhKMzdXV1JUMjVUTzJUQTY1TzZZRFQ3allGU0s0aHM0U2RfY2t3WEhWVENwWnQ2QmFtVkI4aDhOMEIxczBIWlRsT09kZUZocTExNE80Y29aaUszRHpzaldySHRpLVJoSFJ2RjI4YXNNUQ?oc=5</link>
-      <guid isPermaLink="false">338e169dd78483e4</guid>
-      <pubDate>Mon, 14 Dec 2026 00:23:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaylen Waddle has solid outing in Week 14 &amp;nbsp;&amp;nbsp; Yahoo</description>
-    </item>
-    <item>
-      <title>WATCH: JSN torches Giants on corner route for Seahawks TD - Seahawks Wire [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbEhiQjF1bUFXRHN4UnkxeDB2eDhJWmoyWlRYVUhhSjg2Z3QyalB4V0NzcXlScE5oeXRnMUdOWjlXaHVJekh6S3M5T19ITVN3Z2d1MEduYVNDWWgzSWpVVXR3N3VzVU1MM3o5djJ0bTdaUENEMmNnOEtQX1hBWWJNV3lwLTVmczZwQ3RidnRfcmtFNjZ2Y3VvVHBibzRNQk9sOG5xRG9nLThHWFh3MUJlRUktV19vQkM0SWE3NmVrSmZXX3lFRi15S081Mk9kR2hZdWFTc25ZVXBsalo1eWVKellna1JFdw?oc=5</link>
-      <guid isPermaLink="false">08e3e3c6a8fea94f</guid>
-      <pubDate>Sun, 13 Dec 2026 23:31:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>WATCH: JSN torches Giants on corner route for Seahawks TD &amp;nbsp;&amp;nbsp; Seahawks Wire</description>
-    </item>
-    <item>
-      <title>Recap: Jaxon Smith-Njigba’s three TDs lead Seahawks to win over Giants - The Seattle Times [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWJBekstZVExWHZMYVFHY0lKaHVnSGtxZmpWTGx0Y3pGSjNkWmZGLUVCcXFvOTdoX0taUllvR0NZOXIxa2dfbHpMX2c5bnhkdjMwYl9aYUxFa2ppZVFaZVg3cHozZVVMWGhORDJGdXl5TW5KNF8tS2lRN3ZSczI0cks4b2c5cjZ4SFBwUlRZOEwzdV9VeFVzNkFVZVd3OFVWY3MtQ0gtblplek5RMTVVV282NA?oc=5</link>
-      <guid isPermaLink="false">1b39af56730fd682</guid>
-      <pubDate>Sun, 13 Dec 2026 19:55:11 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Recap: Jaxon Smith-Njigba’s three TDs lead Seahawks to win over Giants &amp;nbsp;&amp;nbsp; The Seattle Times</description>
-    </item>
-    <item>
-      <title>Drew Brees on Jaxon Smith-Njigba’s hat trick, Seahawks’ turnover-free formula in rout over Giants - Fox News [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cFRjRTV2VXR5Q1BqUS0zRmxEUUJsRTdUUTljWS00c282ODIwXzhuVlh3YzZoRFhrRnI5WHVKNWVlWlh2RnZmdUo1VjlTQzMtemxBWEFn?oc=5</link>
-      <guid isPermaLink="false">177ee1d6ae9b7dd3</guid>
-      <pubDate>Mon, 14 Dec 2026 01:20:06 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Drew Brees on Jaxon Smith-Njigba’s hat trick, Seahawks’ turnover-free formula in rout over Giants &amp;nbsp;&amp;nbsp; Fox News</description>
-    </item>
-    <item>
-      <title>Seahawks rout Giants as Jaxon Smith-Njigba catches 3 of Sam Darnold&apos;s 5 TD passes - Howl.Link [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE5STC1adWtuNXBvMjZkUWYwdGVIVXd1N1o0YXgwOXdWemtqTlpNYllqSDBGY1RnRWExVGVr?oc=5</link>
-      <guid isPermaLink="false">5fbfcf5699901d5a</guid>
-      <pubDate>Mon, 14 Dec 2026 01:50:50 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Seahawks rout Giants as Jaxon Smith-Njigba catches 3 of Sam Darnold&apos;s 5 TD passes &amp;nbsp;&amp;nbsp; Howl.Link</description>
-    </item>
-    <item>
-      <title>JSN three-TD day ties Seahawks single-season receiving TD record - Seahawks Wire [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWHc5SDdGUzdKR0xRdzB4T2pXZUNjdGM2RDJ5N1QwYUpWTTdZZldjelgzSGVWQ21zQVNmMXVRVUpSS0lEWlY0ZXVSWUFZUkZCUllJZWF6a1pSdS1GbERtdDQwRDZ6QXozRkVTdmVLZWVwVzV5R2owcnRpQ2c2ZjNKWHNvUmtlWTBlejBvdEV0RzhlUXE2QmQwX1g4R3R3WTBIYkxZQ1dZR2pLZmRRV1RjQkRCYV92ckV1amozMm40bEdwWmo2d2l2NldUMVpuQlowSGdEWkVQMHdOTHFmcS1OckxCY3M1Zw?oc=5</link>
-      <guid isPermaLink="false">08d794fba78c4da5</guid>
-      <pubDate>Mon, 14 Dec 2026 00:05:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>JSN three-TD day ties Seahawks single-season receiving TD record &amp;nbsp;&amp;nbsp; Seahawks Wire</description>
-    </item>
-    <item>
-      <title>How Jaxon Smith-Njigba’s longest play of his career got WR back on pace to threaten Calvin Johnson’s receiving record - Sporting News [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0VYM0g0ay1IMjAxZWJ6SUhtcmtpQ1RYOWJhZVVxd2xVSkNfOXdFRnFJOXgtN2p1Zmtvb1BUakk0MGVUNExBVjRkQ3BUMDJsT1A3RVhjbXM3bUhmaDVTRGQxSHEzTGdlUnRvejBQQ25kWGRia3R0UFZkaFpyV0JDVmpQQ0ZVUGcySGZtRTVEOHhyOGZYczNja3BhU1RxQTFkc3NtelVWckFuQ1RqT0F2WVZ6T3JxaEtmNm85VUN0Tmo4ZnNvbkV0TjNqbnBiXzIxNXVmNy1UV3BlVDZNUjgzRGlITDc0aWhK?oc=5</link>
-      <guid isPermaLink="false">78692e79e6d0a0be</guid>
-      <pubDate>Mon, 14 Dec 2026 00:56:09 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>How Jaxon Smith-Njigba’s longest play of his career got WR back on pace to threaten Calvin Johnson’s receiving record &amp;nbsp;&amp;nbsp; Sporting News</description>
-    </item>
-    <item>
-      <title>Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop - ESPN [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcUt5TG5BMWstb3JTU3VCZW45M1hzbHhvbjlqcjlNLVVOdFFCR09fWWNHY1hvUUpJTGZ6YXRKTFhTSTRSUUVZc29pZnhDeTVyV1ZNLVl4c0dHTTMySHpYdWV5dU4yc1FOTnlfZDJqdEN3c0VaUDI0Ykl5VTFTX3I0dkJRQktuZ3pSbi1KQldjbE81MDJkVjZZX0NmSHB3V0FHb19FS3FuOVJQQktZLTdIcUI5eU9RRnhQSDRtT3FTMVVTeFd4RngzN2RTbDItTFZNRTFYVjQ4bmZlcmRXd3c?oc=5</link>
-      <guid isPermaLink="false">5444e5a132494e90</guid>
-      <pubDate>Mon, 14 Dec 2026 02:02:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba Posts Unbelievable Performance in Week 14 - NFL News | Fantasy Football - RotoBaller [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdi02VGZkdXBzVjRGVlpyb0NJTVpqVkhqTEdzMkxIbjZfdVc4TDVRdUpCX0FuTDE0M1o1VE9icDV3TFB2YnoyYVducS04UjlvMm14MldlTmRKbElraXg3anVRcjJ5VENFQm9zRkExRnhTbXlrNkd0TVZOUm13U29qTFFWd3RSYXhJb19IZHMyQzhIT01SalNZc01FRld0Qm1UdHVFeUxGOGtFc0U?oc=5</link>
-      <guid isPermaLink="false">575dec35b746a66d</guid>
-      <pubDate>Mon, 14 Dec 2026 01:29:16 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba Posts Unbelievable Performance in Week 14 - NFL News | Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>NFL: Jaxon Smith-Njigba scores his third of the night with an 89-yard TD - Sky Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGlNaEhvZG9UNzZkSVlFakkyVjBWWEpwTkMxM3ZVamhpYThMeWp2YzVYOTZwc0xfdURXQmhFM2ZrWUFvSVBicU1ueHZwUURXMURyenNpdC0zdF9uWENkMGZSWURmRGRNOTZhWlVhSnk3OFVBWXNRenJIdUNmbFVGaDFWMnM4R0N5dDZlWVQ0d0M5dmtLQl8zMDdLZUZYQ1RIc0VHWlluZTVWWGNMUW95SElwYlh0SjQ?oc=5</link>
-      <guid isPermaLink="false">5d33b29343f5f23a</guid>
-      <pubDate>Mon, 14 Dec 2026 00:20:01 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>NFL: Jaxon Smith-Njigba scores his third of the night with an 89-yard TD &amp;nbsp;&amp;nbsp; Sky Sports</description>
-    </item>
-    <item>
-      <title>Drake Maye lofts it to Demario Douglas for a 38-yard Gain - New England Patriots [DeMario Douglas]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUxYQU10ZXBWblpHMWUzcXRWZXF2X2lja3ZJek5YaVFJNFhIYnd1X1YwUnZlYXh4UG1KWGdnU1dTTUY2djNPUTFsbEZOZUIwVU9RLW9kZjVLSkdfVk5XWTVWT3ZMYXk2dXlqdUp1ZDloclA5NDFXY0VZSlctTmNzclRtVmZ2ekxPX1Nvd3c1Ni1Pdw?oc=5</link>
-      <guid isPermaLink="false">b451cec2869b76d4</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Drake Maye lofts it to Demario Douglas for a 38-yard Gain &amp;nbsp;&amp;nbsp; New England Patriots</description>
-    </item>
-    <item>
-      <title>Smith-Njigba on pace for record-setting season - NBC Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxNR0tBaEQ4V05hc2lTQjVmTC1NMjRQM0hBbXZHN0w0bnhxaUtERjJJQ3JRMzMyTFBKR2R5SEZHYVliMFJ0X0o1ZGFla3l2T2tNRm5ndWpPMFUyMDJiN2VFdXZUTEJsMGJIX3VkdEktamt2dW5kWmotMUJheTZrQTlxSDAycHVaTXY1MHNXb1JTZld5NmJ5MUQ1UFJ4N3JWZ0pnZ043Q1dMQUFjMlQ5ajUwbi11WlFqb3l0Sm1PZmdVNXlUWFFwMmFlZ3hOWndhYlU?oc=5</link>
-      <guid isPermaLink="false">9ac3afbc52d57eb9</guid>
-      <pubDate>Mon, 14 Dec 2026 02:41:49 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Smith-Njigba on pace for record-setting season &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba ducks under defender for his 2nd TD - ESPN [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuQnpLcHBSODBkM2VLRnJnYXlleWtRb1NkbnpsUjJLR3lhMkR5amhkdDFkb1dic3hWMkVvZGJRa1dwajAxQmw4UVY1YzlmNkJOYlNGYUJIbWV0Zw?oc=5</link>
-      <guid isPermaLink="false">44719f583817f6cb</guid>
-      <pubDate>Mon, 14 Dec 2026 00:37:56 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba ducks under defender for his 2nd TD &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>Can Anyone Stop Jaxon Smith-Njigba? - CBS Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPLURKWFRMZl90WDJMbnJfcnFJVnh3TjBwdkxGcl9qaFM1SVF4T3J4UnlvbGc2cXNkU0IwbUNORURlZmp5NmR0dVBlWmJTT0hzUmJoSmFTdzlpR3VRLW9TdkFPRGVxRDhJbER5NXA5YnFnNGt5TG5EZkRBMDZJQ3hCSE90OA?oc=5</link>
-      <guid isPermaLink="false">e455a88d140fcf33</guid>
-      <pubDate>Mon, 14 Dec 2026 00:56:41 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Can Anyone Stop Jaxon Smith-Njigba? &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba hauls in cinematic TD in corner of end zone - ESPN [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WTFxYV9ydFJYWDNMR1VjSjJJZ3VtcEhWbVpYQkRWQ19Sci1pdEhqc2wyQWZpd0RLcVhQTEhwcDV6eHFsM0twdjFheUpBdnhUbjNmQU14bGtndw?oc=5</link>
-      <guid isPermaLink="false">5f6850a1df202fb9</guid>
-      <pubDate>Sun, 13 Dec 2026 23:37:20 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba hauls in cinematic TD in corner of end zone &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>9 winners and 1 loser from Seahawks&apos; 38-10 win over Giants: Sam Darnold and Jaxon Smith-Njigba put NFL on notice - A to Z Sports [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0NiZFhEMUZRdGtibjVVMk82Z3AxcmZGUDlXdGp0YlFvcEJCMTN0UTlYcEhHd0NBV2NxLS1hRTIyY3ZQMnByaVM5VG45dHJTRXA0b0UzRk1Rc00xS0s2WWw5bm55WW5Ca3Bvdy1VS0FDVjlSczIzdXpBblJ6eVUtYUMwbXBHcGNYR2xWZFBtczdDUFpVS2ww?oc=5</link>
-      <guid isPermaLink="false">2311be3fed60c285</guid>
-      <pubDate>Mon, 14 Dec 2026 01:32:28 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>9 winners and 1 loser from Seahawks&apos; 38-10 win over Giants: Sam Darnold and Jaxon Smith-Njigba put NFL on notice &amp;nbsp;&amp;nbsp; A to Z Sports</description>
-    </item>
-    <item>
-      <title>Jaxon Smith-Njigba Matches Seahawks Single-Season TD Record - Demokratis.co.id [Jaxon Smith-Njigba]</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE93R20wMkJXWDFUZzFjOURhRHJSdldvLUEzckFYUXlUbEpRbW5EYjVReWlVVW9hQzREZUhrQ0E5TzdySFZacExVVFlUeGI0SlZGRDd4NWJsRjFueU1JcjJ4YjZNWkhkT0lCTzgyWXNvUllVWUZW?oc=5</link>
-      <guid isPermaLink="false">4888abed56a35c4e</guid>
-      <pubDate>Mon, 14 Dec 2026 00:41:57 GMT</pubDate>
-      <source>Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle</source>
-      <description>Jaxon Smith-Njigba Matches Seahawks Single-Season TD Record &amp;nbsp;&amp;nbsp; Demokratis.co.id</description>
     </item>
   </channel>
 </rss>
