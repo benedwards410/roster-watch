@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T08:43:39.685Z",
+  "builtAt": "2026-12-30T16:38:42.526Z",
   "sources": [
     {
       "id": "reddit-ff-new",
@@ -15,80 +15,62 @@
       "label": "Google News: Herbert, Sanders, Lawrence, Cook, Williams",
       "mode": "roster",
       "ok": true,
-      "ms": 601,
+      "ms": 701,
       "raw": 100,
-      "kept": 7
-    },
-    {
-      "id": "gnews-players-5",
-      "label": "Google News: Okonkwo, Fannin",
-      "mode": "roster",
-      "ok": true,
-      "ms": 548,
-      "raw": 100,
-      "kept": 5
-    },
-    {
-      "id": "gnews-players-2",
-      "label": "Google News: Warren, Jacobs, Williams, Etienne, Mitchell",
-      "mode": "roster",
-      "ok": true,
-      "ms": 654,
-      "raw": 100,
-      "kept": 4
+      "kept": 23
     },
     {
       "id": "gnews-players-3",
       "label": "Google News: Douglas, Wicks, Bernard, Smith-Njigba, Waddle",
       "mode": "roster",
       "ok": true,
-      "ms": 738,
+      "ms": 606,
       "raw": 100,
-      "kept": 4
-    },
-    {
-      "id": "gnews-team-jax",
-      "label": "Google News: Jacksonville Jaguars",
-      "mode": "team",
-      "ok": true,
-      "ms": 717,
-      "raw": 106,
-      "kept": 4
-    },
-    {
-      "id": "gnews-team-cle",
-      "label": "Google News: Cleveland Browns",
-      "mode": "team",
-      "ok": true,
-      "ms": 743,
-      "raw": 105,
-      "kept": 3
-    },
-    {
-      "id": "gnews-team-lac",
-      "label": "Google News: Los Angeles Chargers",
-      "mode": "team",
-      "ok": true,
-      "ms": 637,
-      "raw": 102,
-      "kept": 3
+      "kept": 11
     },
     {
       "id": "gnews-players-4",
       "label": "Google News: Jefferson, Dell, Higgins, Hutchinson, Restrepo",
       "mode": "roster",
       "ok": true,
-      "ms": 636,
+      "ms": 591,
+      "raw": 100,
+      "kept": 8
+    },
+    {
+      "id": "gnews-players-2",
+      "label": "Google News: Warren, Jacobs, Williams, Etienne, Mitchell",
+      "mode": "roster",
+      "ok": true,
+      "ms": 622,
+      "raw": 100,
+      "kept": 7
+    },
+    {
+      "id": "gnews-team-cle",
+      "label": "Google News: Cleveland Browns",
+      "mode": "team",
+      "ok": true,
+      "ms": 732,
+      "raw": 108,
+      "kept": 4
+    },
+    {
+      "id": "gnews-players-5",
+      "label": "Google News: Okonkwo, Fannin",
+      "mode": "roster",
+      "ok": true,
+      "ms": 614,
       "raw": 100,
       "kept": 2
     },
     {
-      "id": "gnews-team-ne",
-      "label": "Google News: New England Patriots",
+      "id": "gnews-team-den",
+      "label": "Google News: Denver Broncos",
       "mode": "team",
       "ok": true,
-      "ms": 669,
-      "raw": 106,
+      "ms": 553,
+      "raw": 102,
       "kept": 2
     },
     {
@@ -96,17 +78,8 @@
       "label": "ProFootballTalk",
       "mode": "roster",
       "ok": true,
-      "ms": 334,
+      "ms": 267,
       "raw": 30,
-      "kept": 1
-    },
-    {
-      "id": "yahoo-nfl",
-      "label": "Yahoo Sports NFL",
-      "mode": "roster",
-      "ok": true,
-      "ms": 404,
-      "raw": 50,
       "kept": 1
     },
     {
@@ -114,53 +87,53 @@
       "label": "Google News: Buffalo Bills",
       "mode": "team",
       "ok": true,
-      "ms": 681,
-      "raw": 112,
+      "ms": 831,
+      "raw": 110,
       "kept": 1
     },
     {
-      "id": "gnews-team-den",
-      "label": "Google News: Denver Broncos",
+      "id": "gnews-team-lac",
+      "label": "Google News: Los Angeles Chargers",
       "mode": "team",
       "ok": true,
-      "ms": 703,
-      "raw": 100,
+      "ms": 669,
+      "raw": 102,
       "kept": 1
     },
     {
-      "id": "gnews-team-gb",
-      "label": "Google News: Green Bay Packers",
+      "id": "gnews-team-ne",
+      "label": "Google News: New England Patriots",
       "mode": "team",
       "ok": true,
-      "ms": 616,
+      "ms": 707,
       "raw": 106,
       "kept": 1
     },
     {
-      "id": "gnews-team-pit",
-      "label": "Google News: Pittsburgh Steelers",
+      "id": "gnews-team-nyj",
+      "label": "Google News: New York Jets",
       "mode": "team",
       "ok": true,
-      "ms": 708,
-      "raw": 103,
+      "ms": 677,
+      "raw": 102,
       "kept": 1
     },
     {
-      "id": "gnews-team-sea",
-      "label": "Google News: Seattle Seahawks",
+      "id": "gnews-team-phi",
+      "label": "Google News: Philadelphia Eagles",
       "mode": "team",
       "ok": true,
-      "ms": 769,
-      "raw": 111,
+      "ms": 735,
+      "raw": 108,
       "kept": 1
     },
     {
-      "id": "gnews-team-ten",
-      "label": "Google News: Tennessee Titans",
+      "id": "gnews-team-was",
+      "label": "Google News: Washington Commanders",
       "mode": "team",
       "ok": true,
-      "ms": 756,
-      "raw": 104,
+      "ms": 697,
+      "raw": 102,
       "kept": 1
     },
     {
@@ -168,7 +141,7 @@
       "label": "ESPN NFL",
       "mode": "roster",
       "ok": true,
-      "ms": 149,
+      "ms": 126,
       "raw": 0,
       "kept": 0
     },
@@ -177,8 +150,17 @@
       "label": "CBS Sports NFL",
       "mode": "roster",
       "ok": true,
-      "ms": 195,
+      "ms": 133,
       "raw": 36,
+      "kept": 0
+    },
+    {
+      "id": "yahoo-nfl",
+      "label": "Yahoo Sports NFL",
+      "mode": "roster",
+      "ok": true,
+      "ms": 727,
+      "raw": 50,
       "kept": 0
     },
     {
@@ -186,7 +168,7 @@
       "label": "Google News: Carolina Panthers",
       "mode": "team",
       "ok": true,
-      "ms": 729,
+      "ms": 669,
       "raw": 102,
       "kept": 0
     },
@@ -195,7 +177,7 @@
       "label": "Google News: Cincinnati Bengals",
       "mode": "team",
       "ok": true,
-      "ms": 665,
+      "ms": 572,
       "raw": 104,
       "kept": 0
     },
@@ -204,8 +186,17 @@
       "label": "Google News: Dallas Cowboys",
       "mode": "team",
       "ok": true,
-      "ms": 669,
-      "raw": 99,
+      "ms": 639,
+      "raw": 98,
+      "kept": 0
+    },
+    {
+      "id": "gnews-team-gb",
+      "label": "Google News: Green Bay Packers",
+      "mode": "team",
+      "ok": true,
+      "ms": 653,
+      "raw": 100,
       "kept": 0
     },
     {
@@ -213,8 +204,17 @@
       "label": "Google News: Houston Texans",
       "mode": "team",
       "ok": true,
-      "ms": 575,
-      "raw": 100,
+      "ms": 536,
+      "raw": 102,
+      "kept": 0
+    },
+    {
+      "id": "gnews-team-jax",
+      "label": "Google News: Jacksonville Jaguars",
+      "mode": "team",
+      "ok": true,
+      "ms": 646,
+      "raw": 106,
       "kept": 0
     },
     {
@@ -222,8 +222,8 @@
       "label": "Google News: Los Angeles Rams",
       "mode": "team",
       "ok": true,
-      "ms": 695,
-      "raw": 105,
+      "ms": 655,
+      "raw": 106,
       "kept": 0
     },
     {
@@ -231,35 +231,35 @@
       "label": "Google News: Minnesota Vikings",
       "mode": "team",
       "ok": true,
-      "ms": 650,
-      "raw": 106,
+      "ms": 777,
+      "raw": 105,
       "kept": 0
     },
     {
-      "id": "gnews-team-nyj",
-      "label": "Google News: New York Jets",
+      "id": "gnews-team-pit",
+      "label": "Google News: Pittsburgh Steelers",
       "mode": "team",
       "ok": true,
-      "ms": 653,
-      "raw": 104,
+      "ms": 671,
+      "raw": 100,
       "kept": 0
     },
     {
-      "id": "gnews-team-phi",
-      "label": "Google News: Philadelphia Eagles",
+      "id": "gnews-team-sea",
+      "label": "Google News: Seattle Seahawks",
       "mode": "team",
       "ok": true,
-      "ms": 860,
+      "ms": 683,
       "raw": 108,
       "kept": 0
     },
     {
-      "id": "gnews-team-was",
-      "label": "Google News: Washington Commanders",
+      "id": "gnews-team-ten",
+      "label": "Google News: Tennessee Titans",
       "mode": "team",
       "ok": true,
-      "ms": 805,
-      "raw": 101,
+      "ms": 624,
+      "raw": 99,
       "kept": 0
     }
   ],
@@ -267,9 +267,9 @@
     "sources": 29,
     "ok": 28,
     "failed": 1,
-    "newThisRun": 42,
+    "newThisRun": 64,
     "inAllFeed": 1200,
-    "inUrgentFeed": 155
+    "inUrgentFeed": 143
   },
   "roster": [
     {
@@ -284,14 +284,14 @@
       "pos": "QB",
       "team": "CLE",
       "verified": true,
-      "recent": 249
+      "recent": 265
     },
     {
       "name": "Trevor Lawrence",
       "pos": "QB",
       "team": "JAX",
       "verified": true,
-      "recent": 96
+      "recent": 88
     },
     {
       "name": "James Cook",
@@ -312,14 +312,14 @@
       "pos": "RB",
       "team": "PIT",
       "verified": true,
-      "recent": 28
+      "recent": 30
     },
     {
       "name": "Josh Jacobs",
       "pos": "RB",
       "team": "GB",
       "verified": true,
-      "recent": 34
+      "recent": 36
     },
     {
       "name": "Kyren Williams",
@@ -340,14 +340,14 @@
       "pos": "WR",
       "team": "NYJ",
       "verified": true,
-      "recent": 6
+      "recent": 7
     },
     {
       "name": "DeMario Douglas",
       "pos": "WR",
       "team": "NE",
       "verified": true,
-      "recent": 11
+      "recent": 10
     },
     {
       "name": "Dontayvion Wicks",
@@ -368,7 +368,7 @@
       "pos": "WR",
       "team": "SEA",
       "verified": true,
-      "recent": 186
+      "recent": 194
     },
     {
       "name": "Jaylen Waddle",
@@ -382,14 +382,14 @@
       "pos": "WR",
       "team": "MIN",
       "verified": true,
-      "recent": 54
+      "recent": 55
     },
     {
       "name": "Tank Dell",
       "pos": "WR",
       "team": "HOU",
       "verified": true,
-      "recent": 15
+      "recent": 14
     },
     {
       "name": "Tee Higgins",
@@ -403,7 +403,7 @@
       "pos": "WR",
       "team": "HOU",
       "verified": true,
-      "recent": 7
+      "recent": 5
     },
     {
       "name": "Xavier Restrepo",
@@ -424,7 +424,7 @@
       "pos": "TE",
       "team": "CLE",
       "verified": true,
-      "recent": 48
+      "recent": 47
     }
   ]
 }
