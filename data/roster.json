@@ -3,7 +3,7 @@
   "_sleeper": {
     "leagueId": "1312070936467365888",
     "username": "teesnutz410",
-    "lastSync": "2026-12-13T13:54:36.229Z"
+    "lastSync": "2026-12-31T18:16:30.284Z"
   },
   "players": [
     {
@@ -213,6 +213,18 @@
       "sleeperId": "6794"
     },
     {
+      "id": "savion-williams",
+      "sleeperId": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
+      "verified": true,
+      "aliases": [
+        "Savion Williams"
+      ],
+      "exclude": []
+    },
+    {
       "id": "dell",
       "name": "Tank Dell",
       "pos": "WR",
@@ -235,20 +247,6 @@
       ],
       "exclude": [],
       "sleeperId": "6801"
-    },
-    {
-      "id": "hutchinson",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "verified": true,
-      "aliases": [
-        "Xavier Hutchinson"
-      ],
-      "exclude": [
-        "Aidan Hutchinson"
-      ],
-      "sleeperId": "10218"
     },
     {
       "id": "xavier-restrepo",
